@@ -7,11 +7,13 @@
 <link rel="stylesheet" href="style.css"></head>
 <body class="chips">
 <header><button id="back" hidden aria-label="رجوع"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><h1 id="title"></h1></header>
-<div class="searchw"><input id="q" type="search" placeholder="ابحث في الدروس" enterkeyhint="search" autocomplete="off"></div>
+<div class="searchw"><input id="q" type="search" placeholder="ابحث في التلاوات والسور" enterkeyhint="search" autocomplete="off"></div>
 <main id="main"></main>
 <div id="np" hidden><div id="err" hidden>تعذّر التشغيل. <a id="errl" target="_blank" rel="noopener">افتح الملف مباشرة</a></div>
 <div class="npi"><b id="npt"></b><small id="nps"></small></div>
 <div class="seek"><span id="tc">0:00</span><input id="bar" type="range" min="0" max="100" step="1" value="0" dir="ltr"><span id="td">0:00</span></div>
-<div class="ctl"><button id="rt"></button><button id="bs" aria-label="تعلية الصوت"></button><button id="pv" aria-label="السابق"><svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM9 12l10 7V5z"/></svg></button><button id="bk" aria-label="رجوع ١٥ ثانية">−١٥</button><button id="pp" class="big"></button><button id="fw" aria-label="تقديم ١٥ ثانية">+١٥</button><button id="nx" aria-label="التالي"><svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM5 5v14l10-7z"/></svg></button></div></div>
+<div class="opts"><button id="rt" aria-label="سرعة التشغيل"></button><button id="bs" aria-label="تعلية الصوت"></button><a id="dlp" class="obtn" href="#" download target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M5 20h14v-2H5v2zM12 3v10.2l3.6-3.6L17 11l-5 5-5-5 1.4-1.4L11 13.2V3h1z"/></svg><span>تنزيل</span></a></div>
+<div class="ctl"><button id="pv" aria-label="السابق"><svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM9 12l10 7V5z"/></svg></button><button id="bk" aria-label="رجوع 15 ثانية">−15</button><button id="pp" class="big"></button><button id="fw" aria-label="تقديم 15 ثانية">+15</button><button id="nx" aria-label="التالي"><svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM5 5v14l10-7z"/></svg></button></div></div>
+<div id="toast" hidden></div>
 <audio id="audio" preload="none" playsinline crossorigin="anonymous"></audio>
 <script src="data.js"></script><script src="app.js"></script></body></html>
