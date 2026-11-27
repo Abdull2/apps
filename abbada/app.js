@@ -71,13 +71,15 @@ function closeSheet(){sheetEl.hidden=true;sheetEl.innerHTML=''}
 sheetEl.addEventListener('click',e=>{if(e.target===sheetEl)closeSheet()});
 function confirmD(title,body,yes){return new Promise(res=>{sheetEl.innerHTML=`<div class="dlg" role="dialog" aria-modal="true"><h3>${esc(title)}</h3><p>${esc(body)}</p><div class="ac"><button data-r="0">إلغاء</button><button class="y" data-r="1">${esc(yes||'نعم، احذف')}</button></div></div>`;sheetEl.hidden=false;sheetEl.onclick=e=>{const b=e.target.closest('button');if(b){sheetEl.onclick=null;closeSheet();res(b.dataset.r==='1')}else if(e.target===sheetEl){sheetEl.onclick=null;closeSheet();res(false)}}})}
 /* ---------- audio state ---------- */
-const audio=$('#audio');
+let audio=$('#audio');const corsEl=audio;let plainEl=null,noCors='',lastStart=0;
+function getPlain(){if(!plainEl){plainEl=document.createElement('audio');plainEl.preload='none';plainEl.setAttribute('playsinline','');bindAudio(plainEl)}return plainEl}
+function useElem(el){const old=audio;try{old.pause()}catch(e){}audio=el;old.replaceWith(el);try{old.removeAttribute('src');old.load()}catch(e){}}
 let queue=[],qi=-1,cur=null,loop=store.get('loop','off'),sleepAt=0,sleepTimer=null,sleepEnd=false,wirdMode=false,lastT=0,lastSave=0,seeking=false,errMsg='',curList=[];
 const rate=()=>store.get('rate',1);
 const BOOST=[[0,1],[3,1.4125],[6,1.9953],[9,2.8184]];
 const boostIdx=()=>Math.min(3,Math.max(0,store.get('boost',0)));
 let bctx=null,bgain=null;
-function applyBoost(){const v=boostIdx();if(v>0&&!bctx){try{const C=window.AudioContext||window.webkitAudioContext;bctx=new C();const src=bctx.createMediaElementSource(audio);bgain=bctx.createGain();const lim=bctx.createDynamicsCompressor();lim.threshold.value=-8;lim.knee.value=6;lim.ratio.value=14;lim.attack.value=.003;lim.release.value=.2;src.connect(bgain);bgain.connect(lim);lim.connect(bctx.destination)}catch(e){bctx=null;return}}
+function applyBoost(){if(audio!==corsEl)return;const v=boostIdx();if(v>0&&!bctx){try{const C=window.AudioContext||window.webkitAudioContext;bctx=new C();const src=bctx.createMediaElementSource(audio);bgain=bctx.createGain();const lim=bctx.createDynamicsCompressor();lim.threshold.value=-8;lim.knee.value=6;lim.ratio.value=14;lim.attack.value=.003;lim.release.value=.2;src.connect(bgain);bgain.connect(lim);lim.connect(bctx.destination)}catch(e){bctx=null;return}}
  if(bgain)bgain.gain.value=BOOST[v][1];if(bctx&&bctx.state==='suspended')bctx.resume()}
 /* wird */
 const today=()=>{const d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()};
@@ -89,7 +91,7 @@ function addListened(dt){const d=today();let c=W.todaySec;if(store.get('wird_day
 function continueWird(){const m=W.m;playQueue(m.tracks,W.idx,{start:W.ms,wird:true})}
 /* queue / playback */
 function playQueue(list,i,o){o=o||{};queue=list.slice();qi=i;wirdMode=!!o.wird;load(o.start||0,true)}
-function load(startMs,autoplay){cur=queue[qi];if(!cur)return;errMsg='';audio.src=cur.url;audio.loop=loop==='one';audio.playbackRate=rate();lastT=0;
+function load(startMs,autoplay){cur=queue[qi];if(!cur)return;errMsg='';lastStart=startMs;{const want=noCors===cur.k?getPlain():corsEl;if(audio!==want)useElem(want)}audio.src=cur.url;audio.loop=loop==='one';audio.playbackRate=rate();lastT=0;
  if(startMs>0){const s=startMs/1000;audio.addEventListener('loadedmetadata',function f(){try{audio.currentTime=Math.max(0,s-1)}catch(e){}audio.removeEventListener('loadedmetadata',f)})}
  const p=audio.play();if(p&&p.catch)p.catch(()=>{});
  const h=store.get('hist',[]).filter(k=>k!==cur.k);h.unshift(cur.k);store.set('hist',h.slice(0,40));
@@ -103,21 +105,24 @@ function skip(d){audio.currentTime=Math.max(0,Math.min(audio.duration||1e9,audio
 function next(){if(!queue.length)return;if(qi+1<queue.length)qi++;else if(loop==='all')qi=0;else{audio.pause();return}load(0)}
 function prev(){if(!queue.length)return;if(audio.currentTime>3){audio.currentTime=0;return}if(qi>0){qi--;load(0)}else audio.currentTime=0}
 function setSleep(min,end){clearTimeout(sleepTimer);sleepTimer=null;sleepAt=0;sleepEnd=!!end;if(min){sleepAt=Date.now()+min*60000;sleepTimer=setTimeout(()=>{audio.pause();sleepAt=0;refresh()},min*60000)}refresh()}
-audio.addEventListener('play',()=>{applyBoost();mark()});audio.addEventListener('pause',mark);
-audio.addEventListener('loadedmetadata',()=>{const d=$('#ptd');if(d)d.textContent=clock(audio.duration);const b=$('#pbar');if(b){b.max=audio.duration}});
-audio.addEventListener('timeupdate',()=>{const t=audio.currentTime,d=audio.duration||(cur?cur.dur:0);
+function bindAudio(a){const on=(ev,f)=>a.addEventListener(ev,e=>{if(a===audio)f(e)});
+on('play',()=>{applyBoost();mark()});on('pause',mark);
+on('loadedmetadata',()=>{const d=$('#ptd');if(d)d.textContent=clock(audio.duration);const b=$('#pbar');if(b){b.max=audio.duration}});
+on('timeupdate',()=>{const t=audio.currentTime,d=audio.duration||(cur?cur.dur:0);
  const mp=$('#mini .pg i');if(mp)mp.style.width=(d?Math.min(100,t/d*100):0)+'%';
  if(!seeking){const b=$('#pbar');if(b){b.max=d||1;b.value=t;b.style.setProperty('--p',(d?t/d*100:0)+'%')}const c=$('#ptc');if(c)c.textContent=clock(t)}
  if(wirdMode&&cur){const dt=t-lastT;if(dt>0&&dt<2){addListened(dt)}store.set('wird_ms',Math.round(t*1000));
   if(W.stop&&W.todayDone){wirdMode=false;audio.pause();toast('أتممتَ ورد اليوم، تقبّل الله منك')}}
  lastT=t;
  if(cur&&Date.now()-lastSave>4000){lastSave=Date.now();store.set('last',{k:cur.k,ms:Math.round(t*1000)})}});
-audio.addEventListener('ended',()=>{if(!cur)return;
+on('ended',()=>{if(!cur)return;
  if(wirdMode&&W.mid===cur.mid){if(cur.ti>=W.m.tracks.length-1){store.set('khatma_count',W.kh+1);store.set('wird_idx',0);store.set('wird_ms',0);wirdMode=false}else{store.set('wird_idx',cur.ti+1);store.set('wird_ms',0)}}
  store.set('last',{k:cur.k,ms:0});
  if(sleepEnd){sleepEnd=false;refresh();return}next()});
-audio.addEventListener('error',()=>{if(!cur||!audio.src)return;errMsg='تعذّر التشغيل، تحقق من الاتصال بالإنترنت';refresh()});
-audio.addEventListener('playing',()=>{if(errMsg){errMsg='';refresh()}});
+on('error',()=>{if(!cur||!audio.src)return;if(audio===corsEl&&noCors!==cur.k&&audio.error&&audio.error.code===4){noCors=cur.k;load(lastStart,true);return}errMsg='تعذّر التشغيل، تحقق من الاتصال بالإنترنت';refresh()});
+on('playing',()=>{if(errMsg){errMsg='';refresh()}});
+}
+bindAudio(audio);
 function mark(){$$('.trk').forEach(e=>{const on=cur&&e.dataset.k===cur.k;e.classList.toggle('on',!!on);const b=e.querySelector('.badge');if(b)b.classList.toggle('on',!!on);const q=e.querySelector('.eq');if(q)q.hidden=!on});
  const pp=$('#ppb');if(pp)pp.innerHTML=I(audio.paused?'play':'pause');const mt=$('#mini .tg');if(mt){mt.innerHTML=I(audio.paused?'play':'pause');mt.firstChild.style.cssText='width:.5em;height:.5em'}}
 function refresh(){renderMini();if(!$('#player').hidden)renderPlayer();mark()}
@@ -179,7 +184,7 @@ function contPage(){const ls=contList(),secs=ls.reduce((a,t)=>a+t.dur,0);const o
  <div class="card" style="margin-top:18px;font-weight:500;font-size:13px">${ls.length?ls.length+' تلاوة · '+fmtLong(secs):'لا توجد تلاوات في هذا المدى في المصحف المختار.'}</div><div style="margin-top:14px"><button class="btn w" data-act="cgo" ${ls.length?'':'disabled'}>${I('play')}<span>ابدأ التشغيل</span></button></div>`}
 function contList(){const a=Math.min(cs.from,cs.to),b=Math.max(cs.from,cs.to);return mById(cs.m).tracks.filter(t=>t.s>0&&t.s>=a&&t.s<=b)}
 function aboutPage(){const src=[['المصحف المرتل','archive.org/details/mohammed-abada'],['تلاوات التراويح والقيام','archive.org/details/20240119_20240119_1523']];
- main.innerHTML=topBar()+`<h1 class="ttl" style="text-align:center;font-size:24px">عن الموقع</h1>${ornament('s')}<div style="height:18px"></div><div class="card g" style="font-size:14.5px;line-height:1.9">موقع غير رسمي، أعدّه أحد محبّي تلاوات الشيخ للاستماع فقط، وليس صادرًا عن الشيخ ولا عن جهة تمثّله. جميع التلاوات ملك أصحابها ومصادرها الأصلية.</div><div class="sec">المصادر الأصلية</div><p class="note" style="margin-top:0;font-size:12px">يُشغَّل الصوت مباشرة من أرشيف الإنترنت (archive.org) ولا يُعاد رفعه هنا.</p>${src.map(s=>`<a class="src" href="https://${s[1]}" target="_blank" rel="noopener"><b>${s[0]}</b><small>${s[1]}</small></a>`).join('')}<div class="sec">الخصوصية</div><p style="font-size:12.5px;line-height:1.8;margin:0">لا حسابات ولا إعلانات ولا أدوات تحليل أو تتبّع. لا يطلب الموقع أي بيانات منك. المحفوظات والتقدّم في الورد وسجل الاستماع تبقى في متصفحك فقط.</p><p class="un" style="text-align:center;color:var(--mute);font-size:11.5px;margin-top:18px">نسخة الويب 16</p>`}
+ main.innerHTML=topBar()+`<h1 class="ttl" style="text-align:center;font-size:24px">عن الموقع</h1>${ornament('s')}<div style="height:18px"></div><div class="card g" style="font-size:14.5px;line-height:1.9">موقع غير رسمي، أعدّه أحد محبّي تلاوات الشيخ للاستماع فقط، وليس صادرًا عن الشيخ ولا عن جهة تمثّله. جميع التلاوات ملك أصحابها ومصادرها الأصلية.</div><div class="sec">المصادر الأصلية</div><p class="note" style="margin-top:0;font-size:12px">يُشغَّل الصوت مباشرة من أرشيف الإنترنت (archive.org) ولا يُعاد رفعه هنا.</p>${src.map(s=>`<a class="src" href="https://${s[1]}" target="_blank" rel="noopener"><b>${s[0]}</b><small>${s[1]}</small></a>`).join('')}<div class="sec">الخصوصية</div><p style="font-size:12.5px;line-height:1.8;margin:0">لا حسابات ولا إعلانات ولا أدوات تحليل أو تتبّع. لا يطلب الموقع أي بيانات منك. المحفوظات والتقدّم في الورد وسجل الاستماع تبقى في متصفحك فقط.</p><p class="un" style="text-align:center;color:var(--mute);font-size:11.5px;margin-top:18px">نسخة الويب 18</p>`}
 /* ---------- nav / mini / player ---------- */
 const TABS=[['#/','home','الرئيسية'],['#/idx','list','الفهرس'],['#/lib','bm','مكتبتي'],['#/more','tune','المزيد']];
 function renderNav(tab){$('#nav').innerHTML=TABS.map(t=>`<a href="${t[0]}" class="${t[0]===tab?'on':''}" ${t[0]===tab?'aria-current="page"':''}><span class="pill">${I(t[0]===tab&&t[1]==='bm'?'bmf':t[1])}</span><span>${t[2]}</span></a>`).join('')}
@@ -198,7 +203,7 @@ function renderPlayer(){const p=$('#player');if(!cur){p.hidden=true;return}const
  <div class="seek"><input id="pbar" type="range" min="0" max="${d||1}" step="1" value="${audio.currentTime||0}" style="--p:${d?Math.min(100,(audio.currentTime||0)/d*100):0}%" aria-label="موضع التشغيل"><div class="tm"><span id="ptc">${clock(audio.currentTime)}</span><span id="ptd">${audio.duration?clock(audio.duration):clock(t.dur)}</span></div></div>
  <div class="ctl"><button data-act="prev" aria-label="السابق">${I('prev')}</button><button data-act="rew" aria-label="رجوع 15 ثانية">${I('rew')}</button><button class="big" id="ppb" data-act="toggle" aria-label="تشغيل أو إيقاف مؤقت">${I(audio.paused?'play':'pause')}</button><button data-act="fwd" aria-label="تقديم 15 ثانية">${I('fwd')}</button><button data-act="next" aria-label="التالي">${I('next')}</button></div>
  <div class="pills"><button class="pill2" data-act="speed">${I('speed')}<span>السرعة ${r}×</span></button><button class="pill2${loop!=='off'?' on':''}" data-act="loop">${I(loop==='one'?'rep1':'rep')}<span>${loop==='off'?'بلا تكرار':loop==='one'?'تكرار السورة':'تكرار القائمة'}</span></button><button class="pill2${sleepAt||sleepEnd?' on':''}" data-act="sleep">${I('moon')}<span>${sl}</span></button></div>
- <div class="pills" style="margin-top:10px"><button class="pill2${bi?' on':''}" data-act="boost">${I('vol')}<span>${bi?'تعلية الصوت '+LRM+'+'+BOOST[bi][0]+PDF+' ديسيبل':'تعلية الصوت'}</span></button></div>
+ <div class="pills" style="margin-top:10px"><button class="pill2${bi&&noCors!==t.k?' on':''}"${noCors===t.k?' disabled style="opacity:.55"':''} data-act="boost">${I('vol')}<span>${noCors===t.k?'تعلية الصوت غير متاحة لهذه التلاوة':bi?'تعلية الصوت '+LRM+'+'+BOOST[bi][0]+PDF+' ديسيبل':'تعلية الصوت'}</span></button></div>
  <button class="ql" data-act="queue">${I('queue')}<span>القائمة الحالية</span></button></div>`;
  p.hidden=false;const b=$('#pbar');b.oninput=()=>{seeking=true;$('#ptc').textContent=clock(b.value);b.style.setProperty('--p',(b.value/(b.max||1)*100)+'%')};b.onchange=()=>{audio.currentTime=+b.value;seeking=false}}
 function closePlayer(){$('#player').hidden=true}
@@ -244,7 +249,7 @@ document.addEventListener('click',e=>{const t=e.target;
   case 'loop':loop=loop==='off'?'one':loop==='one'?'all':'off';store.set('loop',loop);audio.loop=loop==='one';refresh();return;
   case 'speed':sheet(`<h3>سرعة التشغيل</h3><div class="ch" style="margin-top:10px">${[.75,1,1.25,1.5,1.75,2].map(s=>`<button class="chip${rate()===s?' on':''}" data-act="setrate" data-v="${s}">${s}×</button>`).join('')}</div>`);return;
   case 'setrate':store.set('rate',+a.dataset.v);audio.playbackRate=+a.dataset.v;closeSheet();refresh();return;
-  case 'boost':sheet(`<h3>تعلية الصوت</h3><p>للتلاوات منخفضة الصوت. القيم بالديسيبل، والحد الأقصى 9.</p><div class="ch eq">${BOOST.map((b,i)=>`<button class="chip${boostIdx()===i?' on':''}" data-act="setboost" data-v="${i}">${i?LRM+'+'+b[0]+PDF:'عادي'}</button>`).join('')}</div>`);return;
+  case 'boost':if(cur&&noCors===cur.k){toast('تعلية الصوت غير متاحة لهذه التلاوة');return}sheet(`<h3>تعلية الصوت</h3><p>للتلاوات منخفضة الصوت. القيم بالديسيبل، والحد الأقصى 9.</p><div class="ch eq">${BOOST.map((b,i)=>`<button class="chip${boostIdx()===i?' on':''}" data-act="setboost" data-v="${i}">${i?LRM+'+'+b[0]+PDF:'عادي'}</button>`).join('')}</div>`);return;
   case 'setboost':store.set('boost',+a.dataset.v);applyBoost();closeSheet();refresh();return;
   case 'sleep':sheet(`<h3>مؤقّت النوم</h3>${[15,30,45,60].map(m=>`<button class="opt" data-act="setsleep" data-v="${m}">بعد ${m} دقيقة</button>`).join('')}<button class="opt" data-act="setsleep" data-v="end">عند نهاية المقطع الحالي</button>${sleepAt||sleepEnd?'<button class="opt" data-act="setsleep" data-v="0">إلغاء المؤقّت</button>':''}`);return;
   case 'setsleep':{const v=a.dataset.v;closeSheet();if(v==='end')setSleep(0,true);else setSleep(+v,false);return}
