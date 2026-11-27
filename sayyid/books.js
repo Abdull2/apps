@@ -1,0 +1,1 @@
+window.BOOKS_DATA=[];window.__books={booksPage(){location.replace("#/")},bookPage(){location.replace("#/")}};
