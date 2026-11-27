@@ -39,3 +39,5 @@ a{color:inherit;text-decoration:none}
 .hero{text-align:center}.hero .face{display:block;width:92px;height:92px;margin:0 auto 12px;border-radius:50%;object-fit:cover;box-shadow:0 4px 14px rgba(0,0,0,.22)}
 
 body.chips .hero{display:block;text-align:center;padding:calc(22px + env(safe-area-inset-top)) 0 10px}body.chips:has(.hero) header{display:none}body.chips .hero b{display:block;font-size:30px;font-weight:700;line-height:1.4}body.chips .hero small{display:block;margin-top:2px;opacity:.7;font-size:13px}
+
+.trk .fv{flex:none;margin-inline-start:auto;border:0;background:none;color:var(--muted);font-size:24px;line-height:1;width:44px;height:44px;cursor:pointer;padding:0}.trk .fv.on{color:#c8962b}#bs{font-size:14px!important;min-width:48px!important;border-radius:22px!important}

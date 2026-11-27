@@ -7,30 +7,35 @@ const clock=s=>{if(!isFinite(s))return'0:00';s=Math.floor(s);const h=Math.floor(
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const all=[];D.sections.forEach((s,si)=>s.tracks.forEach((t,ti)=>all.push({si,ti,t,n:norm(t.t+' '+s.title)})));
 const store={get:(k,d)=>{try{return JSON.parse(localStorage.getItem(D.id+':'+k))??d}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem(D.id+':'+k,JSON.stringify(v))}catch(e){}}};
+const favs=()=>store.get('fav',[]),isFav=id=>favs().includes(id);
+function toggleFav(id){const f=favs(),i=f.indexOf(id);i<0?f.push(id):f.splice(i,1);store.set('fav',f)}
 const audio=$('#audio');let cur=null,queue=[],qi=-1,seeking=false;
 const main=$('#main'),title=$('#title'),back=$('#back'),q=$('#q');
 function icon(n){return {play:'<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>',pause:'<svg viewBox="0 0 24 24"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>'}[n]}
 function trackRow(si,ti,showSec){const s=D.sections[si],t=s.tracks[ti],id=si+'.'+ti,on=cur===id;
- return `<li class="trk${on?' on':''}" data-si="${si}" data-ti="${ti}"><button class="pl" aria-label="تشغيل">${icon(on&&!audio.paused?'pause':'play')}</button><div class="tt"><b>${esc(t.t)}</b><small>${showSec?esc(s.title)+(t.d?' · ':''):''}${t.d?fmt(t.d):''}</small></div></li>`}
+ return `<li class="trk${on?' on':''}" data-si="${si}" data-ti="${ti}"><button class="pl" aria-label="تشغيل">${icon(on&&!audio.paused?'pause':'play')}</button><div class="tt"><b>${esc(t.t)}</b><small>${showSec?esc(s.title)+(t.d?' · ':''):''}${t.d?fmt(t.d):''}</small></div><button class="fv${isFav(id)?' on':''}" aria-label="${isFav(id)?'إزالة من المحفوظات':'حفظ'}" aria-pressed="${isFav(id)}">${isFav(id)?'★':'☆'}</button></li>`}
 function home(){document.body.dataset.pg='home';back.hidden=true;title.textContent=D.name;document.title=D.name;
  let h=`<div class="hero"><img class="face" src="face.jpg" alt=""><b>${esc(D.name)}</b><small>${ar(all.length)} مادة · ${ar(D.sections.length)} أقسام</small></div>`;const last=store.get('last');
  if(last&&D.sections[last.si]&&D.sections[last.si].tracks[last.ti]){const t=D.sections[last.si].tracks[last.ti];h+=`<button class="resume" data-si="${last.si}" data-ti="${last.ti}"><small>أكمل الاستماع</small><b>${esc(t.t)}</b></button>`}
- h+=`<ul class="secs">`+D.sections.map((s,i)=>`<li><a href="#/s/${i}"><span class="sn">${esc(s.title)}</span><span class="sc">${ar(s.tracks.length)}</span></a></li>`).join('')+`</ul>`;
+ const fc=favs().length;h+=`<ul class="secs"><li><a href="#/fav"><span class="sn">★ المحفوظات</span><span class="sc">${ar(fc)}</span></a></li>`+D.sections.map((s,i)=>`<li><a href="#/s/${i}"><span class="sn">${esc(s.title)}</span><span class="sc">${ar(s.tracks.length)}</span></a></li>`).join('')+`</ul>`;
  if(D.groups){}
  main.innerHTML=h;window.scrollTo(0,0)}
 function section(i){const s=D.sections[i];if(!s)return home();document.body.dataset.pg='sub';back.hidden=false;title.textContent=s.title;
  main.innerHTML=`<ul class="trks">`+s.tracks.map((t,j)=>trackRow(i,j,false)).join('')+`</ul>`;window.scrollTo(0,0)}
+function favPage(){document.body.dataset.pg='sub';back.hidden=false;title.textContent='المحفوظات';
+ const r=favs().map(id=>id.split('.').map(Number)).filter(([si,ti])=>D.sections[si]&&D.sections[si].tracks[ti]);
+ main.innerHTML=r.length?`<ul class="trks">`+r.map(([si,ti])=>trackRow(si,ti,true)).join('')+`</ul>`:'<p class="empty">لا توجد محفوظات بعد. اضغط ☆ بجانب أي درس لحفظه هنا.</p>';window.scrollTo(0,0)}
 function search(v){const n=norm(v);if(!n){route();return}document.body.dataset.pg='sub';back.hidden=false;title.textContent='نتائج البحث';
  const w=n.split(' ');const r=all.filter(x=>w.every(k=>x.n.includes(k))).slice(0,300);
  main.innerHTML=r.length?`<p class="cnt">${ar(r.length)} نتيجة</p><ul class="trks">`+r.map(x=>trackRow(x.si,x.ti,true)).join('')+`</ul>`:'<p class="empty">لا توجد نتائج</p>'}
-function route(){const m=location.hash.match(/^#\/s\/(\d+)/);if(q.value.trim()){search(q.value);return}m?section(+m[1]):home()}
+function route(){const m=location.hash.match(/^#\/s\/(\d+)/);if(q.value.trim()){search(q.value);return}if(location.hash==='#/fav'){favPage();return}m?section(+m[1]):home()}
 addEventListener('hashchange',()=>{q.value='';route()});
 q.addEventListener('input',()=>search(q.value));
 back.addEventListener('click',()=>{if(q.value){q.value='';route()}else if(history.length>1&&location.hash)history.back();else location.hash=''});
 function setQueue(si){queue=D.sections[si].tracks.map((_,i)=>si+'.'+i)}
 function play(si,ti,resume){const t=D.sections[si].tracks[ti];cur=si+'.'+ti;setQueue(si);qi=ti;
  $('#np').hidden=false;$('#npt').textContent=t.t;$('#nps').textContent=D.sections[si].title;
- $('#err').hidden=true;audio.src=t.u;audio.playbackRate=store.get('rate',1);
+ $('#err').hidden=true;$('#td').textContent='\u2026';$('#tc').textContent='0:00';bar.max=100;bar.value=0;audio.src=t.u;audio.playbackRate=store.get('rate',1);
  const pos=store.get('pos',{})[cur];if(resume&&pos)audio.addEventListener('loadedmetadata',function f(){audio.currentTime=Math.max(0,pos-3);audio.removeEventListener('loadedmetadata',f)});
  const p=audio.play();if(p&&p.catch)p.catch(()=>{});store.set('last',{si,ti});
  if('mediaSession' in navigator){navigator.mediaSession.metadata=new MediaMetadata({title:t.t,artist:D.name,album:D.sections[si].title});
@@ -39,7 +44,7 @@ function play(si,ti,resume){const t=D.sections[si].tracks[ti];cur=si+'.'+ti;setQ
  mark()}
 function step(d){const[si]=cur.split('.').map(Number);const n=qi+d;if(n<0||n>=D.sections[si].tracks.length)return;play(si,n,false)}
 function mark(){document.querySelectorAll('.trk').forEach(e=>{const on=cur===e.dataset.si+'.'+e.dataset.ti;e.classList.toggle('on',on);e.querySelector('.pl').innerHTML=icon(on&&!audio.paused?'pause':'play')});$('#pp').innerHTML=icon(audio.paused?'play':'pause')}
-document.addEventListener('click',e=>{const r=e.target.closest('.trk,.resume');if(!r)return;const si=+r.dataset.si,ti=+r.dataset.ti;
+document.addEventListener('click',e=>{const fv=e.target.closest('.fv');if(fv){e.stopPropagation();const li=fv.closest('.trk');toggleFav(li.dataset.si+'.'+li.dataset.ti);if(location.hash==='#/fav'&&!q.value)favPage();else{const on=isFav(li.dataset.si+'.'+li.dataset.ti);fv.classList.toggle('on',on);fv.textContent=on?'★':'☆';fv.setAttribute('aria-pressed',on)}return}const r=e.target.closest('.trk,.resume');if(!r)return;const si=+r.dataset.si,ti=+r.dataset.ti;
  if(r.classList.contains('trk')&&cur===si+'.'+ti){audio.paused?audio.play():audio.pause();return}play(si,ti,true)});
 $('#pp').onclick=()=>{if(!cur)return;audio.paused?audio.play():audio.pause()};
 $('#bk').onclick=()=>audio.currentTime=Math.max(0,audio.currentTime-15);
@@ -55,5 +60,13 @@ let lastSave=0;audio.addEventListener('timeupdate',()=>{if(!seeking){bar.value=a
 audio.addEventListener('ended',()=>{const p=store.get('pos',{});delete p[cur];store.set('pos',p);step(1)});
 audio.addEventListener('error',()=>{const t=cur&&D.sections[cur.split('.')[0]].tracks[qi];$('#err').hidden=false;$('#errl').href=t?t.u:'#'});
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+const boosts=[[1,'عادي'],[1.4,'+٣'],[2,'+٦'],[2.8,'+٩']];let bctx=null,bgain=null;
+function applyBoost(){const v=store.get('boost',0),g=boosts[v][0];
+ if(g>1&&!bctx){try{const C=window.AudioContext||window.webkitAudioContext;bctx=new C();const src=bctx.createMediaElementSource(audio);bgain=bctx.createGain();const lim=bctx.createDynamicsCompressor();lim.threshold.value=-8;lim.knee.value=6;lim.ratio.value=14;lim.attack.value=0.003;lim.release.value=0.2;src.connect(bgain);bgain.connect(lim);lim.connect(bctx.destination)}catch(e){bctx=null;return}}
+ if(bgain)bgain.gain.value=g;if(bctx&&bctx.state==='suspended')bctx.resume();
+ $('#bs').textContent=v?'🔊'+boosts[v][1]:'🔈';$('#bs').title='تعلية الصوت: '+(v?boosts[v][1]+' ديسيبل':'عادي')}
+$('#bs').onclick=()=>{store.set('boost',(store.get('boost',0)+1)%boosts.length);applyBoost()};
+audio.addEventListener('play',()=>{if(store.get('boost',0))applyBoost()});
+$('#bs').textContent=store.get('boost',0)?'🔊'+boosts[store.get('boost',0)][1]:'🔈';
 route();
 })();
