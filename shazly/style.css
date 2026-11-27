@@ -129,3 +129,5 @@ header{padding-top:calc(18px + env(safe-area-inset-top));padding-bottom:8px}
 #scw[hidden]{display:none}#scw .scb{display:flex;align-items:center;gap:8px;min-height:44px}#scw .scb b{flex:1;font-size:15px;line-height:1.7;font-weight:700}
 #scx{width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:var(--fg);font-size:26px;line-height:1}
 #scw iframe{width:100%;height:120px;border:0;display:block}body.scon main{padding-bottom:210px}
+
+.av{overflow:hidden}.av img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}

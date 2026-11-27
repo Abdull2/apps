@@ -13,7 +13,7 @@ function icon(n){return {play:'<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/
 function trackRow(si,ti,showSec){const s=D.sections[si],t=s.tracks[ti],id=si+'.'+ti,on=cur===id;
  return `<li class="trk${on?' on':''}" data-si="${si}" data-ti="${ti}"><button class="pl" aria-label="تشغيل">${icon(on&&!audio.paused?'pause':'play')}</button><div class="tt"><b>${esc(t.t)}</b><small>${showSec?esc(s.title)+(t.d?' · ':''):''}${t.d?fmt(t.d):''}</small></div></li>`}
 function home(){document.body.dataset.pg='home';back.hidden=true;title.textContent=D.name;document.title=D.name;
- let h=`<div class="hero"><b>${esc(D.name)}</b><small>${ar(all.length)} مادة · ${ar(D.sections.length)} أقسام</small></div>`;const last=store.get('last');
+ let h=`<div class="hero"><img class="face" src="face.jpg" alt=""><b>${esc(D.name)}</b><small>${ar(all.length)} مادة · ${ar(D.sections.length)} أقسام</small></div>`;const last=store.get('last');
  if(last&&D.sections[last.si]&&D.sections[last.si].tracks[last.ti]){const t=D.sections[last.si].tracks[last.ti];h+=`<button class="resume" data-si="${last.si}" data-ti="${last.ti}"><small>أكمل الاستماع</small><b>${esc(t.t)}</b></button>`}
  h+=`<ul class="secs">`+D.sections.map((s,i)=>`<li><a href="#/s/${i}"><span class="sn">${esc(s.title)}</span><span class="sc">${ar(s.tracks.length)}</span></a></li>`).join('')+`</ul>`;
  if(D.groups){}
