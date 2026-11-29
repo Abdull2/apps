@@ -64,7 +64,7 @@ input[type=range]{width:100%;direction:ltr;accent-color:var(--fill);height:30px}
 .acts button{display:flex;flex-direction:column;align-items:center}
 #wbox{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:calc(100% - 48px);max-width:472px;z-index:11}
 #wbox .lab{font-size:13px;color:var(--mut);margin-bottom:6px}
-#wbox iframe{width:100%;height:120px;border:0;border-radius:12px;background:var(--card)}
+#wbox iframe{width:100%;height:84px;border:0;border-radius:12px;background:var(--card)}
 #wbox.off{left:-3000px;transform:none;width:380px;bottom:auto;top:0}
 .msg{color:var(--cu);text-align:center;margin-top:12px;font-size:16px}
 .sheet{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:20;display:none;align-items:flex-end;justify-content:center}
@@ -90,6 +90,8 @@ h1+.card,h1+#bk{margin-top:12px}
 .stk{bottom:-120px;padding-bottom:12px}
 #app.hm .stk{bottom:-44px}
 .stk::after{content:"";position:absolute;left:0;right:0;top:100%;height:140px;background:var(--bg)}
+.attr{text-align:center;margin-top:14px;font-size:14px;color:var(--mut);line-height:1.8}.attr a{color:var(--cu);text-decoration:underline}.acts .i{width:24px;height:24px}
+#rp.on{color:var(--cu)}
 </style></head><body>
 <div id="app">
 <div class="view" id="v-home"></div><div class="view" id="v-browse"></div><div class="view" id="v-lib"></div><div class="view" id="v-sub"></div>
@@ -133,7 +135,7 @@ search:'<circle cx="11" cy="11" r="6"/><path d="M15.500 15.500L20 20"/>',inf:'<p
 function ic(n,sz){return '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"'+(sz?' style="width:'+sz+'px;height:'+sz+'px"':'')+'>'+IC[n]+'</svg>'}
 
 // ---------- storage (local only) ----------
-var ST={sessions:[],fav:[],recent:[],last:null,big:0};
+var ST={sessions:[],fav:[],recent:[],last:null,big:0,rep:0};
 try{var raw=localStorage.getItem('alm1');if(raw)ST=Object.assign(ST,JSON.parse(raw))}catch(e){}
 function save(){try{localStorage.setItem('alm1',JSON.stringify(ST))}catch(e){}}
 if(ST.big)document.documentElement.style.fontSize='20px';
@@ -168,19 +170,30 @@ function ensureWidget(t,auto){
   if(!W){
     if(!window.SC||!SC.Widget){injectApi(function(ok){if(ok)ensureWidget(t,auto);else{P.err=true;P.loading=false;msg('تعذّر تحميل مشغّل ساوند كلاود. تحقق من الاتصال بالإنترنت ثم اضغط تشغيل.');upd()}});return}
     var f=document.createElement('iframe');f.id='scw';f.allow='autoplay';f.title='مشغّل ساوند كلاود الرسمي';
-    f.src='https://w.soundcloud.com/player/?url='+encodeURIComponent(scUrl(t))+'&auto_play='+(auto?'true':'false')+'&visual=false&show_comments=false&hide_related=true&show_reposts=false&color=%23B77B65';
+    f.src='https://w.soundcloud.com/player/?url='+encodeURIComponent(scUrl(t))+'&auto_play='+(auto?'true':'false')+'&visual=false&show_artwork=false&show_playcount=false&sharing=false&buying=false&download=false&show_comments=false&hide_related=true&show_reposts=false&color=%23B77B65';
     box.appendChild(f);
     W=SC.Widget(f);
-    W.bind(SC.Widget.Events.READY,function(){wReady=true;P.loading=false;upd()});
-    W.bind(SC.Widget.Events.PLAY,function(){P.playing=true;P.loading=false;P.err=false;clearTimeout(watch);msg('');upd()});
+    W.bind(SC.Widget.Events.READY,function(){wReady=true;P.loading=false;upd();attr()});
+    W.bind(SC.Widget.Events.PLAY,function(){P.playing=true;P.loading=false;P.err=false;clearTimeout(watch);msg('');upd();attr()});
     W.bind(SC.Widget.Events.PAUSE,function(){P.playing=false;upd()});
     W.bind(SC.Widget.Events.ERROR,function(){P.err=true;P.loading=false;P.playing=false;msg('تعذّر تشغيل هذا التسجيل. تحقق من الاتصال ثم اضغط تشغيل.');upd()});
     W.bind(SC.Widget.Events.PLAY_PROGRESS,function(e){var p=e.currentPosition;if(p>P.pos)P.elapsed+=Math.min(p-P.pos,2000);P.pos=p;progress()});
     W.bind(SC.Widget.Events.FINISH,finished);
   }else{
-    W.load(scUrl(t),{auto_play:!!auto,visual:false,show_comments:false,hide_related:true,show_reposts:false,color:'#B77B65'});
+    W.load(scUrl(t),{auto_play:!!auto,visual:false,show_artwork:false,show_playcount:false,sharing:false,buying:false,download:false,show_comments:false,hide_related:true,show_reposts:false,color:'#B77B65'});
   }
 }
+var CR=null;
+function crHtml(){var t=P.q[P.i];
+  function ok(u){return typeof u==='string'&&u.indexOf('https://soundcloud.com/')===0}
+  if(!t||!CR||String(CR.id)!==String(t.sc))return 'الصوت من SoundCloud، عبر مشغّلها الرسمي';
+  var h='المصدر: SoundCloud · الرافع: ';
+  h+=ok(CR.uu)?'<a href="'+esc(CR.uu)+'" target="_blank" rel="noopener">'+esc(CR.u||'SoundCloud')+'</a>':esc(CR.u||'غير معروف');
+  if(ok(CR.url))h+='<br><a href="'+esc(CR.url)+'" target="_blank" rel="noopener">فتح هذا التسجيل على <span dir="ltr">SoundCloud</span></a>';
+  return h}
+function attr(){var t=P.q[P.i];if(!W||!t)return;
+  try{W.getCurrentSound(function(s){if(!s||String(s.id)!==String(t.sc))return;var u=s.user||{};
+   CR={id:s.id,u:u.username,uu:u.permalink_url,url:s.permalink_url};var e=document.getElementById('attr');if(e)e.innerHTML=crHtml()})}catch(x){}}
 var apiTry=null;
 function injectApi(cb){
   if(window.SC&&SC.Widget){cb(true);return}
@@ -202,7 +215,9 @@ function startSession(q,from,pos){
   loadCur(true,pos||0);openPlayer()}
 function finished(){
   var timeUp=P.stopCur||(P.stopSec&&P.elapsed/1000>=P.stopSec);
-  if(timeUp||P.i>=P.q.length-1){P.playing=false;P.pos=P.q[P.i].d;upd();return}
+  if(timeUp){P.playing=false;P.pos=P.q[P.i].d;upd();return}
+  if(ST.rep===1){loadCur(true,0);return}
+  if(P.i>=P.q.length-1){if(ST.rep===2&&P.q.length){P.i=0;loadCur(true,0);return}P.playing=false;P.pos=P.q[P.i].d;upd();return}
   P.i++;loadCur(true,0)}
 function toggle(){if(!W){if(P.q[P.i])loadCur(true,0);return}if(P.err&&!P.playing){loadCur(true,P.pos);return}P.playing?W.pause():W.play()}
 function seekMs(ms){if(W){W.seekTo(ms);P.pos=ms;progress()}}
@@ -283,8 +298,8 @@ function playerHtml(){
    '<div class="big">'+esc(title(t))+'</div><div class="m center" style="font-size:17px">'+esc(serById[t.s].title)+'</div>'+
    '<div style="margin-top:28px"><input type="range" id="pseek" min="0" max="1000" value="'+Math.round(P.pos/t.d*1000)+'" aria-label="موضع التشغيل"><div class="tr" style="margin-top:0;font-size:14px;color:var(--mut)"><span class="n" id="ppos">'+fmt(P.pos/1000)+'</span><span class="n">'+fmt(sec(t))+'</span></div></div>'+
    '<div class="tr" id="ctl" style="margin-top:16px"><button class="sk" id="b15" aria-label="رجوع 15 ثانية">'+ic('b15')+'</button><button id="pv" aria-label="السابق">'+ic('prev')+'</button><button class="pp" id="pp" aria-label="'+(P.playing?'إيقاف مؤقت':'تشغيل')+'">'+(P.loading?'<span style="font-size:16px">...</span>':ic(P.playing?'pause':'play'))+'</button><button id="nx" aria-label="التالي">'+ic('next')+'</button><button class="sk" id="f15" aria-label="تقديم 15 ثانية">'+ic('f15')+'</button></div>'+
-   '<div class="msg" id="pmsg"></div>'+
-   '<div class="acts"><button id="fv">'+ic('heart')+'<span>'+(fav?'في المفضلة':'مفضلة')+'</span></button><button id="tm">'+ic('moon')+'<span>'+(P.stopCur||P.stopSec?'المؤقّت · يعمل':'المؤقّت')+'</span></button></div>'}
+   '<div class="msg" id="pmsg"></div><div class="attr" id="attr">'+crHtml()+'</div>'+
+   '<div class="acts"><button id="fv">'+ic('heart')+'<span>'+(fav?'في المفضلة':'مفضلة')+'</span></button><button id="rp" class="'+(ST.rep?'on':'')+'" aria-label="التكرار"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 2l3 3-3 3M4 11V9a4 4 0 0 1 4-4h12M7 22l-3-3 3-3M20 13v2a4 4 0 0 1-4 4H4"/></svg><span>'+(ST.rep===1?'تكرار التلاوة':ST.rep===2?'تكرار الجلسة':'التكرار')+'</span></button><button id="tm">'+ic('moon')+'<span>'+(P.stopCur||P.stopSec?'المؤقّت · يعمل':'المؤقّت')+'</span></button></div>'}
 var views={};
 function show(name,html,cb){
   ['home','browse','lib','sub'].forEach(function(v){$('#v-'+v).classList.toggle('on',v===name)});
@@ -347,6 +362,7 @@ function bindPlayer(){
   $('#pc').onclick=closePlayer;$('#pp').onclick=toggle;$('#nx').onclick=next;$('#pv').onclick=prev;
   $('#b15').onclick=function(){skipMs(-15000)};$('#f15').onclick=function(){skipMs(15000)};
   var sl=$('#pseek');sl.onchange=function(){var t=P.q[P.i];seekMs(sl.value/1000*t.d)};
+  $('#rp').onclick=function(){ST.rep=(ST.rep+1)%3;save();upd()};
   $('#fv').onclick=function(){var id=P.q[P.i].id,i=ST.fav.indexOf(id);if(i>=0)ST.fav.splice(i,1);else ST.fav.unshift(id);save();upd()};
   $('#tm').onclick=function(){var sh=$('#sheet');
     sh.querySelector('div').innerHTML='<div style="font-size:22px;font-weight:700;margin-bottom:8px">المؤقّت · لا تُقطع أي تلاوة</div><button class="opt" data-m="0">إيقاف المؤقّت</button><button class="opt" data-m="-1">بعد انتهاء التلاوة الحالية</button><button class="opt" data-m="15">بعد 15 دقيقة، عند نهاية التلاوة</button><button class="opt" data-m="30">بعد 30 دقيقة، عند نهاية التلاوة</button>';
