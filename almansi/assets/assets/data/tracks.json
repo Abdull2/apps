@@ -1,0 +1,6063 @@
+{
+ "schema": 1,
+ "reciter": "القارئ عبدالرحمن المنسي",
+ "note": "فهرس التلاوات. لم يُنزَّل أي صوت.",
+ "series": [
+  {
+   "id": "khatma1445q1",
+   "title": "الختمة الأولى · رمضان 1445",
+   "kind": "khatma",
+   "fileCount": 107,
+   "totalMs": 55530520,
+   "note": "ينقصها السور 10 و11 و12 و13 و14 و21 و22"
+  },
+  {
+   "id": "khatma1445q2",
+   "title": "الختمة الثانية · رمضان 1445",
+   "kind": "khatma",
+   "fileCount": 78,
+   "totalMs": 65951060,
+   "note": "السور 1-77 وجزء عم في ملف واحد"
+  },
+  {
+   "id": "hl1445",
+   "title": "مميزات قيام رمضان 1445",
+   "kind": "highlights",
+   "fileCount": 54,
+   "totalMs": 2887795,
+   "note": ""
+  },
+  {
+   "id": "hl1447",
+   "title": "مميزات قيام رمضان 1447",
+   "kind": "highlights",
+   "fileCount": 42,
+   "totalMs": 2102398,
+   "note": ""
+  },
+  {
+   "id": "mihrab",
+   "title": "تلاوات محرابية مختارة",
+   "kind": "highlights",
+   "fileCount": 10,
+   "totalMs": 454876,
+   "note": "المدد العشر تطابق مقاطع «مميزات قيام رمضان 1445»: 9 بالعنوان نفسه وواحد بإملاء مختلف. لم تُقارن الأصوات"
+  }
+ ],
+ "tracks": [
+  {
+   "seriesId": "khatma1445q1",
+   "order": 1,
+   "durationMs": 24586,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488358
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s001",
+   "kind": "surah",
+   "surah": 1,
+   "title": "سورة الفاتحة"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 2,
+   "durationMs": 4752602,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488334
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s002",
+   "kind": "surah",
+   "surah": 2,
+   "title": "سورة البقرة"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 3,
+   "durationMs": 2829068,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488322
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s003",
+   "kind": "surah",
+   "surah": 3,
+   "title": "سورة آل عمران"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 4,
+   "durationMs": 2907446,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488343
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s004",
+   "kind": "surah",
+   "surah": 4,
+   "title": "سورة النساء"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 5,
+   "durationMs": 2224089,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488325
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s005",
+   "kind": "surah",
+   "surah": 5,
+   "title": "سورة المائدة"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 6,
+   "durationMs": 2468453,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488331
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s006",
+   "kind": "surah",
+   "surah": 6,
+   "title": "سورة الأنعام"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 7,
+   "durationMs": 2779506,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488349
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s007",
+   "kind": "surah",
+   "surah": 7,
+   "title": "سورة الأعراف"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 8,
+   "durationMs": 1035678,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488313
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s008",
+   "kind": "surah",
+   "surah": 8,
+   "title": "سورة الأنفال"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 9,
+   "durationMs": 2191589,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488316
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s009",
+   "kind": "surah",
+   "surah": 9,
+   "title": "سورة التوبة"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 10,
+   "durationMs": 563640,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488319
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s015",
+   "kind": "surah",
+   "surah": 15,
+   "title": "سورة الحجر"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 11,
+   "durationMs": 1497526,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488328
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s016",
+   "kind": "surah",
+   "surah": 16,
+   "title": "سورة النحل"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 12,
+   "durationMs": 1323769,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488346
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s017",
+   "kind": "surah",
+   "surah": 17,
+   "title": "سورة الإسراء"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 13,
+   "durationMs": 1171125,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488415
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s018",
+   "kind": "surah",
+   "surah": 18,
+   "title": "سورة الكهف"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 14,
+   "durationMs": 777184,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488364
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s019",
+   "kind": "surah",
+   "surah": 19,
+   "title": "سورة مريم"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 15,
+   "durationMs": 1014287,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488373
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s020",
+   "kind": "surah",
+   "surah": 20,
+   "title": "سورة طه"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 16,
+   "durationMs": 892929,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488457
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s023",
+   "kind": "surah",
+   "surah": 23,
+   "title": "سورة المؤمنون"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 17,
+   "durationMs": 1116881,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488544
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s024",
+   "kind": "surah",
+   "surah": 24,
+   "title": "سورة النور"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 18,
+   "durationMs": 782919,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488352
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s025",
+   "kind": "surah",
+   "surah": 25,
+   "title": "سورة الفرقان"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 19,
+   "durationMs": 1127168,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488472
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s026",
+   "kind": "surah",
+   "surah": 26,
+   "title": "سورة الشعراء"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 20,
+   "durationMs": 969266,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488499
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s027",
+   "kind": "surah",
+   "surah": 27,
+   "title": "سورة النمل"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 21,
+   "durationMs": 1144953,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488340
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s028",
+   "kind": "surah",
+   "surah": 28,
+   "title": "سورة القصص"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 22,
+   "durationMs": 813066,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488427
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s029",
+   "kind": "surah",
+   "surah": 29,
+   "title": "سورة العنكبوت"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 23,
+   "durationMs": 682957,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488403
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s030",
+   "kind": "surah",
+   "surah": 30,
+   "title": "سورة الروم"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 24,
+   "durationMs": 436408,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488439
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s031",
+   "kind": "surah",
+   "surah": 31,
+   "title": "سورة لقمان"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 25,
+   "durationMs": 310363,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488532
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s032",
+   "kind": "surah",
+   "surah": 32,
+   "title": "سورة السجدة"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 26,
+   "durationMs": 1112127,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488490
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s033",
+   "kind": "surah",
+   "surah": 33,
+   "title": "سورة الأحزاب"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 27,
+   "durationMs": 657377,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488409
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s034",
+   "kind": "surah",
+   "surah": 34,
+   "title": "سورة سبأ"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 28,
+   "durationMs": 615612,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488376
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s035",
+   "kind": "surah",
+   "surah": 35,
+   "title": "سورة فاطر"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 29,
+   "durationMs": 582203,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488412
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s036",
+   "kind": "surah",
+   "surah": 36,
+   "title": "سورة يس"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 30,
+   "durationMs": 752989,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488379
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s037",
+   "kind": "surah",
+   "surah": 37,
+   "title": "سورة الصافات"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 31,
+   "durationMs": 585647,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488361
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s038",
+   "kind": "surah",
+   "surah": 38,
+   "title": "سورة ص"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 32,
+   "durationMs": 909043,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488337
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s039",
+   "kind": "surah",
+   "surah": 39,
+   "title": "سورة الزمر"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 33,
+   "durationMs": 930687,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488466
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s040",
+   "kind": "surah",
+   "surah": 40,
+   "title": "سورة غافر"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 34,
+   "durationMs": 656248,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488424
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s041",
+   "kind": "surah",
+   "surah": 41,
+   "title": "سورة فصلت"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 35,
+   "durationMs": 683080,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488355
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s042",
+   "kind": "surah",
+   "surah": 42,
+   "title": "سورة الشورى"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 36,
+   "durationMs": 740491,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488463
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s043",
+   "kind": "surah",
+   "surah": 43,
+   "title": "سورة الزخرف"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 37,
+   "durationMs": 315625,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488382
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s044",
+   "kind": "surah",
+   "surah": 44,
+   "title": "سورة الدخان"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 38,
+   "durationMs": 399628,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488517
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s045",
+   "kind": "surah",
+   "surah": 45,
+   "title": "سورة الجاثية"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 39,
+   "durationMs": 484792,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488619
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s046",
+   "kind": "surah",
+   "surah": 46,
+   "title": "سورة الأحقاف"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 40,
+   "durationMs": 440995,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488469
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s047",
+   "kind": "surah",
+   "surah": 47,
+   "title": "سورة محمد"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 41,
+   "durationMs": 444248,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488367
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s048",
+   "kind": "surah",
+   "surah": 48,
+   "title": "سورة الفتح"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 42,
+   "durationMs": 275907,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488493
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s049",
+   "kind": "surah",
+   "surah": 49,
+   "title": "سورة الحجرات"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 43,
+   "durationMs": 303695,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488400
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s050",
+   "kind": "surah",
+   "surah": 50,
+   "title": "سورة ق"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 44,
+   "durationMs": 285108,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488487
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s051",
+   "kind": "surah",
+   "surah": 51,
+   "title": "سورة الذاريات"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 45,
+   "durationMs": 260594,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488571
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s052",
+   "kind": "surah",
+   "surah": 52,
+   "title": "سورة الطور"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 46,
+   "durationMs": 288675,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488391
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s053",
+   "kind": "surah",
+   "surah": 53,
+   "title": "سورة النجم"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 47,
+   "durationMs": 286436,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488388
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s054",
+   "kind": "surah",
+   "surah": 54,
+   "title": "سورة القمر"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 48,
+   "durationMs": 370240,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488442
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s055",
+   "kind": "surah",
+   "surah": 55,
+   "title": "سورة الرحمن"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 49,
+   "durationMs": 356164,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488430
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s056",
+   "kind": "surah",
+   "surah": 56,
+   "title": "سورة الواقعة"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 50,
+   "durationMs": 470185,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488514
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s057",
+   "kind": "surah",
+   "surah": 57,
+   "title": "سورة الحديد"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 51,
+   "durationMs": 374068,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488370
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s058",
+   "kind": "surah",
+   "surah": 58,
+   "title": "سورة المجادلة"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 52,
+   "durationMs": 349480,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488436
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s059",
+   "kind": "surah",
+   "surah": 59,
+   "title": "سورة الحشر"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 53,
+   "durationMs": 285887,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488397
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s060",
+   "kind": "surah",
+   "surah": 60,
+   "title": "سورة الممتحنة"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 54,
+   "durationMs": 175579,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488475
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s061",
+   "kind": "surah",
+   "surah": 61,
+   "title": "سورة الصف"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 55,
+   "durationMs": 121352,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488547
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s062",
+   "kind": "surah",
+   "surah": 62,
+   "title": "سورة الجمعة"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 56,
+   "durationMs": 142010,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488556
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s063",
+   "kind": "surah",
+   "surah": 63,
+   "title": "سورة المنافقون"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 57,
+   "durationMs": 187668,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488418
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s064",
+   "kind": "surah",
+   "surah": 64,
+   "title": "سورة التغابن"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 58,
+   "durationMs": 223826,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488460
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s065",
+   "kind": "surah",
+   "surah": 65,
+   "title": "سورة الطلاق"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 59,
+   "durationMs": 201576,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488574
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s066",
+   "kind": "surah",
+   "surah": 66,
+   "title": "سورة التحريم"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 60,
+   "durationMs": 265361,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488592
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s067",
+   "kind": "surah",
+   "surah": 67,
+   "title": "سورة الملك"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 61,
+   "durationMs": 270170,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488589
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s068",
+   "kind": "surah",
+   "surah": 68,
+   "title": "سورة القلم"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 62,
+   "durationMs": 246630,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488394
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s069",
+   "kind": "surah",
+   "surah": 69,
+   "title": "سورة الحاقة"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 63,
+   "durationMs": 198787,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488565
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s070",
+   "kind": "surah",
+   "surah": 70,
+   "title": "سورة المعارج"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 64,
+   "durationMs": 182843,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488484
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s071",
+   "kind": "surah",
+   "surah": 71,
+   "title": "سورة نوح"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 65,
+   "durationMs": 215712,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488568
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s072",
+   "kind": "surah",
+   "surah": 72,
+   "title": "سورة الجن"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 66,
+   "durationMs": 165960,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488628
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s073",
+   "kind": "surah",
+   "surah": 73,
+   "title": "سورة المزمل"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 67,
+   "durationMs": 211369,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488622
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s074",
+   "kind": "surah",
+   "surah": 74,
+   "title": "سورة المدثر"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 68,
+   "durationMs": 139033,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488550
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s075",
+   "kind": "surah",
+   "surah": 75,
+   "title": "سورة القيامة"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 69,
+   "durationMs": 221714,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488559
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s076",
+   "kind": "surah",
+   "surah": 76,
+   "title": "سورة الإنسان"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 70,
+   "durationMs": 184844,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488601
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s077",
+   "kind": "surah",
+   "surah": 77,
+   "title": "سورة المرسلات"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 71,
+   "durationMs": 164273,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488586
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s078",
+   "kind": "surah",
+   "surah": 78,
+   "title": "سورة النبأ"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 72,
+   "durationMs": 164995,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488562
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s079",
+   "kind": "surah",
+   "surah": 79,
+   "title": "سورة النازعات"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 73,
+   "durationMs": 141930,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488445
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s080",
+   "kind": "surah",
+   "surah": 80,
+   "title": "سورة عبس"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 74,
+   "durationMs": 93526,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488607
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s081",
+   "kind": "surah",
+   "surah": 81,
+   "title": "سورة التكوير"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 75,
+   "durationMs": 69185,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488538
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s082",
+   "kind": "surah",
+   "surah": 82,
+   "title": "سورة الانفطار"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 76,
+   "durationMs": 155866,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488535
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s083",
+   "kind": "surah",
+   "surah": 83,
+   "title": "سورة المطففين"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 77,
+   "durationMs": 96188,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488496
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s084",
+   "kind": "surah",
+   "surah": 84,
+   "title": "سورة الانشقاق"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 78,
+   "durationMs": 95452,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488616
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s085",
+   "kind": "surah",
+   "surah": 85,
+   "title": "سورة البروج"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 79,
+   "durationMs": 60457,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488421
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s086",
+   "kind": "surah",
+   "surah": 86,
+   "title": "سورة الطارق"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 80,
+   "durationMs": 60660,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488613
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s087",
+   "kind": "surah",
+   "surah": 87,
+   "title": "سورة الأعلى"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 81,
+   "durationMs": 80927,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488520
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s088",
+   "kind": "surah",
+   "surah": 88,
+   "title": "سورة الغاشية"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 82,
+   "durationMs": 116991,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488502
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s089",
+   "kind": "surah",
+   "surah": 89,
+   "title": "سورة الفجر"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 83,
+   "durationMs": 68422,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488481
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s090",
+   "kind": "surah",
+   "surah": 90,
+   "title": "سورة البلد"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 84,
+   "durationMs": 56096,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488580
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s091",
+   "kind": "surah",
+   "surah": 91,
+   "title": "سورة الشمس"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 85,
+   "durationMs": 64605,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488604
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s092",
+   "kind": "surah",
+   "surah": 92,
+   "title": "سورة الليل"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 86,
+   "durationMs": 39406,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488577
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s093",
+   "kind": "surah",
+   "surah": 93,
+   "title": "سورة الضحى"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 87,
+   "durationMs": 22744,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488541
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s094",
+   "kind": "surah",
+   "surah": 94,
+   "title": "سورة الشرح"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 88,
+   "durationMs": 31129,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488625
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s095",
+   "kind": "surah",
+   "surah": 95,
+   "title": "سورة التين"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 89,
+   "durationMs": 63577,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488385
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s096",
+   "kind": "surah",
+   "surah": 96,
+   "title": "سورة العلق"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 90,
+   "durationMs": 24960,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488454
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s097",
+   "kind": "surah",
+   "surah": 97,
+   "title": "سورة القدر"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 91,
+   "durationMs": 74847,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488529
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s098",
+   "kind": "surah",
+   "surah": 98,
+   "title": "سورة البينة"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 92,
+   "durationMs": 34755,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488448
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s099",
+   "kind": "surah",
+   "surah": 99,
+   "title": "سورة الزلزلة"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 93,
+   "durationMs": 37866,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488505
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s100",
+   "kind": "surah",
+   "surah": 100,
+   "title": "سورة العاديات"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 94,
+   "durationMs": 36664,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488523
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s101",
+   "kind": "surah",
+   "surah": 101,
+   "title": "سورة القارعة"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 95,
+   "durationMs": 30274,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488406
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s102",
+   "kind": "surah",
+   "surah": 102,
+   "title": "سورة التكاثر"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 96,
+   "durationMs": 14034,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488631
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s103",
+   "kind": "surah",
+   "surah": 103,
+   "title": "سورة العصر"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 97,
+   "durationMs": 30390,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488610
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s104",
+   "kind": "surah",
+   "surah": 104,
+   "title": "سورة الهمزة"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 98,
+   "durationMs": 22724,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488634
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s105",
+   "kind": "surah",
+   "surah": 105,
+   "title": "سورة الفيل"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 99,
+   "durationMs": 19840,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488553
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s106",
+   "kind": "surah",
+   "surah": 106,
+   "title": "سورة قريش"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 100,
+   "durationMs": 24462,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488478
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s107",
+   "kind": "surah",
+   "surah": 107,
+   "title": "سورة الماعون"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 101,
+   "durationMs": 11712,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488526
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s108",
+   "kind": "surah",
+   "surah": 108,
+   "title": "سورة الكوثر"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 102,
+   "durationMs": 21275,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488595
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s109",
+   "kind": "surah",
+   "surah": 109,
+   "title": "سورة الكافرون"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 103,
+   "durationMs": 19331,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488511
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s110",
+   "kind": "surah",
+   "surah": 110,
+   "title": "سورة النصر"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 104,
+   "durationMs": 20643,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488598
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s111",
+   "kind": "surah",
+   "surah": 111,
+   "title": "سورة المسد"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 105,
+   "durationMs": 10788,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488433
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s112",
+   "kind": "surah",
+   "surah": 112,
+   "title": "سورة الإخلاص"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 106,
+   "durationMs": 17709,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488583
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s113",
+   "kind": "surah",
+   "surah": 113,
+   "title": "سورة الفلق"
+  },
+  {
+   "seriesId": "khatma1445q1",
+   "order": 107,
+   "durationMs": 22694,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388488508
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q1-s114",
+   "kind": "surah",
+   "surah": 114,
+   "title": "سورة الناس"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 1,
+   "durationMs": 24844,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490527
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s001",
+   "kind": "surah",
+   "surah": 1,
+   "title": "سورة الفاتحة"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 2,
+   "durationMs": 5055731,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490500
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s002",
+   "kind": "surah",
+   "surah": 2,
+   "title": "سورة البقرة"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 3,
+   "durationMs": 2949096,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490515
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s003",
+   "kind": "surah",
+   "surah": 3,
+   "title": "سورة آل عمران"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 4,
+   "durationMs": 3149472,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490503
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s004",
+   "kind": "surah",
+   "surah": 4,
+   "title": "سورة النساء"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 5,
+   "durationMs": 2293886,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490524
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s005",
+   "kind": "surah",
+   "surah": 5,
+   "title": "سورة المائدة"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 6,
+   "durationMs": 2448437,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490506
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s006",
+   "kind": "surah",
+   "surah": 6,
+   "title": "سورة الأنعام"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 7,
+   "durationMs": 2744165,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490539
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s007",
+   "kind": "surah",
+   "surah": 7,
+   "title": "سورة الأعراف"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 8,
+   "durationMs": 1033900,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490509
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s008",
+   "kind": "surah",
+   "surah": 8,
+   "title": "سورة الأنفال"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 9,
+   "durationMs": 2186568,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490659
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s009",
+   "kind": "surah",
+   "surah": 9,
+   "title": "سورة التوبة"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 10,
+   "durationMs": 1592644,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490578
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s010",
+   "kind": "surah",
+   "surah": 10,
+   "title": "سورة يونس"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 11,
+   "durationMs": 1588559,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490587
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s011",
+   "kind": "surah",
+   "surah": 11,
+   "title": "سورة هود"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 12,
+   "durationMs": 1490409,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490518
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s012",
+   "kind": "surah",
+   "surah": 12,
+   "title": "سورة يوسف"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 13,
+   "durationMs": 714767,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490536
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s013",
+   "kind": "surah",
+   "surah": 13,
+   "title": "سورة الرعد"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 14,
+   "durationMs": 709340,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490569
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s014",
+   "kind": "surah",
+   "surah": 14,
+   "title": "سورة إبراهيم"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 15,
+   "durationMs": 557840,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490512
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s015",
+   "kind": "surah",
+   "surah": 15,
+   "title": "سورة الحجر"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 16,
+   "durationMs": 1507332,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490611
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s016",
+   "kind": "surah",
+   "surah": 16,
+   "title": "سورة النحل"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 17,
+   "durationMs": 1324911,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490590
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s017",
+   "kind": "surah",
+   "surah": 17,
+   "title": "سورة الإسراء"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 18,
+   "durationMs": 1256936,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490563
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s018",
+   "kind": "surah",
+   "surah": 18,
+   "title": "سورة الكهف"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 19,
+   "durationMs": 846760,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490581
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s019",
+   "kind": "surah",
+   "surah": 19,
+   "title": "سورة مريم"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 20,
+   "durationMs": 1125190,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490551
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s020",
+   "kind": "surah",
+   "surah": 20,
+   "title": "سورة طه"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 21,
+   "durationMs": 963951,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490599
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s021",
+   "kind": "surah",
+   "surah": 21,
+   "title": "سورة الأنبياء"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 22,
+   "durationMs": 1034945,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490530
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s022",
+   "kind": "surah",
+   "surah": 22,
+   "title": "سورة الحج"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 23,
+   "durationMs": 895650,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490596
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s023",
+   "kind": "surah",
+   "surah": 23,
+   "title": "سورة المؤمنون"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 24,
+   "durationMs": 1140999,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490722
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s024",
+   "kind": "surah",
+   "surah": 24,
+   "title": "سورة النور"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 25,
+   "durationMs": 747509,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490629
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s025",
+   "kind": "surah",
+   "surah": 25,
+   "title": "سورة الفرقان"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 26,
+   "durationMs": 1084988,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490632
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s026",
+   "kind": "surah",
+   "surah": 26,
+   "title": "سورة الشعراء"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 27,
+   "durationMs": 982585,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490623
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s027",
+   "kind": "surah",
+   "surah": 27,
+   "title": "سورة النمل"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 28,
+   "durationMs": 1158742,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490548
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s028",
+   "kind": "surah",
+   "surah": 28,
+   "title": "سورة القصص"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 29,
+   "durationMs": 848343,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490521
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s029",
+   "kind": "surah",
+   "surah": 29,
+   "title": "سورة العنكبوت"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 30,
+   "durationMs": 692946,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490542
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s030",
+   "kind": "surah",
+   "surah": 30,
+   "title": "سورة الروم"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 31,
+   "durationMs": 438053,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490584
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s031",
+   "kind": "surah",
+   "surah": 31,
+   "title": "سورة لقمان"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 32,
+   "durationMs": 323974,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490671
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s032",
+   "kind": "surah",
+   "surah": 32,
+   "title": "سورة السجدة"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 33,
+   "durationMs": 1135102,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490707
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s033",
+   "kind": "surah",
+   "surah": 33,
+   "title": "سورة الأحزاب"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 34,
+   "durationMs": 717022,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490647
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s034",
+   "kind": "surah",
+   "surah": 34,
+   "title": "سورة سبإ"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 35,
+   "durationMs": 654358,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490680
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s035",
+   "kind": "surah",
+   "surah": 35,
+   "title": "سورة فاطر"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 36,
+   "durationMs": 622342,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490620
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s036",
+   "kind": "surah",
+   "surah": 36,
+   "title": "سورة يس"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 37,
+   "durationMs": 777094,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490614
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s037",
+   "kind": "surah",
+   "surah": 37,
+   "title": "سورة الصافات"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 38,
+   "durationMs": 615790,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490662
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s038",
+   "kind": "surah",
+   "surah": 38,
+   "title": "سورة ص"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 39,
+   "durationMs": 979246,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490560
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s039",
+   "kind": "surah",
+   "surah": 39,
+   "title": "سورة الزمر"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 40,
+   "durationMs": 1008382,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490641
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s040",
+   "kind": "surah",
+   "surah": 40,
+   "title": "سورة غافر"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 41,
+   "durationMs": 700102,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490533
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s041",
+   "kind": "surah",
+   "surah": 41,
+   "title": "سورة فصلت"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 42,
+   "durationMs": 717142,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490557
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s042",
+   "kind": "surah",
+   "surah": 42,
+   "title": "سورة الشورى"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 43,
+   "durationMs": 737494,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490554
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s043",
+   "kind": "surah",
+   "surah": 43,
+   "title": "سورة الزخرف"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 44,
+   "durationMs": 321478,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490656
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s044",
+   "kind": "surah",
+   "surah": 44,
+   "title": "سورة الدخان"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 45,
+   "durationMs": 426814,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490602
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s045",
+   "kind": "surah",
+   "surah": 45,
+   "title": "سورة الجاثية"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 46,
+   "durationMs": 534214,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490650
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s046",
+   "kind": "surah",
+   "surah": 46,
+   "title": "سورة الأحقاف"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 47,
+   "durationMs": 489550,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490566
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s047",
+   "kind": "surah",
+   "surah": 47,
+   "title": "سورة محمد"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 48,
+   "durationMs": 510934,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490731
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s048",
+   "kind": "surah",
+   "surah": 48,
+   "title": "سورة الفتح"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 49,
+   "durationMs": 305494,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490716
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s049",
+   "kind": "surah",
+   "surah": 49,
+   "title": "سورة الحجرات"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 50,
+   "durationMs": 345094,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490665
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s050",
+   "kind": "surah",
+   "surah": 50,
+   "title": "سورة ق"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 51,
+   "durationMs": 298366,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490668
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s051",
+   "kind": "surah",
+   "surah": 51,
+   "title": "سورة الذاريات"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 52,
+   "durationMs": 270094,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490686
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s052",
+   "kind": "surah",
+   "surah": 52,
+   "title": "سورة الطور"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 53,
+   "durationMs": 302686,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490701
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s053",
+   "kind": "surah",
+   "surah": 53,
+   "title": "سورة النجم"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 54,
+   "durationMs": 297406,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490728
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s054",
+   "kind": "surah",
+   "surah": 54,
+   "title": "سورة القمر"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 55,
+   "durationMs": 395830,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490575
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s055",
+   "kind": "surah",
+   "surah": 55,
+   "title": "سورة الرحمن"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 56,
+   "durationMs": 389494,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490713
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s056",
+   "kind": "surah",
+   "surah": 56,
+   "title": "سورة الواقعة"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 57,
+   "durationMs": 497326,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490617
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s057",
+   "kind": "surah",
+   "surah": 57,
+   "title": "سورة الحديد"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 58,
+   "durationMs": 391678,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490725
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s059",
+   "kind": "surah",
+   "surah": 59,
+   "title": "سورة الحشر"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 59,
+   "durationMs": 413350,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490644
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s058",
+   "kind": "surah",
+   "surah": 58,
+   "title": "سورة المجادلة"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 60,
+   "durationMs": 324790,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490545
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s060",
+   "kind": "surah",
+   "surah": 60,
+   "title": "سورة الممتحنة"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 61,
+   "durationMs": 179566,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490653
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s061",
+   "kind": "surah",
+   "surah": 61,
+   "title": "سورة الصف"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 62,
+   "durationMs": 147622,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490719
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s062",
+   "kind": "surah",
+   "surah": 62,
+   "title": "سورة الجمعة"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 63,
+   "durationMs": 165814,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490635
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s063",
+   "kind": "surah",
+   "surah": 63,
+   "title": "سورة المنافقون"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 64,
+   "durationMs": 202222,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490698
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s064",
+   "kind": "surah",
+   "surah": 64,
+   "title": "سورة التغابن"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 65,
+   "durationMs": 262654,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490638
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s065",
+   "kind": "surah",
+   "surah": 65,
+   "title": "سورة الطلاق"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 66,
+   "durationMs": 236278,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490710
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s066",
+   "kind": "surah",
+   "surah": 66,
+   "title": "سورة التحريم"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 67,
+   "durationMs": 265966,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490704
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s067",
+   "kind": "surah",
+   "surah": 67,
+   "title": "سورة الملك"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 68,
+   "durationMs": 269686,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490593
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s068",
+   "kind": "surah",
+   "surah": 68,
+   "title": "سورة القلم"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 69,
+   "durationMs": 247894,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490572
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s069",
+   "kind": "surah",
+   "surah": 69,
+   "title": "سورة الحاقة"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 70,
+   "durationMs": 211822,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490626
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s070",
+   "kind": "surah",
+   "surah": 70,
+   "title": "سورة المعارج"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 71,
+   "durationMs": 190750,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490683
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s071",
+   "kind": "surah",
+   "surah": 71,
+   "title": "سورة نوح"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 72,
+   "durationMs": 224878,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490605
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s072",
+   "kind": "surah",
+   "surah": 72,
+   "title": "سورة الجن"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 73,
+   "durationMs": 173398,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490674
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s073",
+   "kind": "surah",
+   "surah": 73,
+   "title": "سورة المزمل"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 74,
+   "durationMs": 224374,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490689
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s074",
+   "kind": "surah",
+   "surah": 74,
+   "title": "سورة المدثر"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 75,
+   "durationMs": 154318,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490677
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s075",
+   "kind": "surah",
+   "surah": 75,
+   "title": "سورة القيامة"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 76,
+   "durationMs": 242518,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490608
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s076",
+   "kind": "surah",
+   "surah": 76,
+   "title": "سورة الإنسان"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 77,
+   "durationMs": 195094,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490695
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-s077",
+   "kind": "surah",
+   "surah": 77,
+   "title": "سورة المرسلات"
+  },
+  {
+   "seriesId": "khatma1445q2",
+   "order": 78,
+   "durationMs": 2264062,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2388490692
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "khatma1445q2-juz-amma",
+   "kind": "juz",
+   "title": "جزء عم"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 1,
+   "durationMs": 40990,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645373
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-01",
+   "kind": "highlight",
+   "title": "ألم تر إلى الملأ من بني اسرائيل"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 2,
+   "durationMs": 65230,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645385
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-02",
+   "kind": "highlight",
+   "title": "أواخر سورة البقرة"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 3,
+   "durationMs": 34558,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645370
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-03",
+   "kind": "highlight",
+   "title": "اوكلما عاهدوا عهداً"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 4,
+   "durationMs": 57934,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645382
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-04",
+   "kind": "highlight",
+   "title": "آية الكرسي"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 5,
+   "durationMs": 41158,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645379
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-05",
+   "kind": "highlight",
+   "title": "ما ننسخ من آية"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 6,
+   "durationMs": 15718,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645376
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-06",
+   "kind": "highlight",
+   "title": "واذا سألك عبادي عني فاني قريب"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 7,
+   "durationMs": 46582,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645406
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-07",
+   "kind": "highlight",
+   "title": "وأقيموا الصلاة وآتوا لزكاة"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 8,
+   "durationMs": 30046,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645475
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-08",
+   "kind": "highlight",
+   "title": "ود كثير من أهل الكتاب لو يردونكم"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 9,
+   "durationMs": 62662,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645388
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-09",
+   "kind": "highlight",
+   "title": "وقال لهم نبيهم ان الله قد بعث لكم طالوت ملكاً"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 10,
+   "durationMs": 59998,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645430
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-10",
+   "kind": "highlight",
+   "title": "يا أيها الذين آمنوا استعينوا بالصبر والصلاة"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 11,
+   "durationMs": 52318,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645391
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-11",
+   "kind": "highlight",
+   "title": "ان يمسسكم قرح"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 12,
+   "durationMs": 32950,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645469
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-12",
+   "kind": "highlight",
+   "title": "ان ينصركم الله فلا غالب لكم"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 13,
+   "durationMs": 63166,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645523
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-13",
+   "kind": "highlight",
+   "title": "كنتم خير امة اخرجت للناس"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 14,
+   "durationMs": 23446,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645511
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-14",
+   "kind": "highlight",
+   "title": "وما محمد الا رسول"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 15,
+   "durationMs": 34510,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645394
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-15",
+   "kind": "highlight",
+   "title": "افلا يتدبرون القران"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 16,
+   "durationMs": 93070,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645436
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-16",
+   "kind": "highlight",
+   "title": "انا اوحينا اليك"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 17,
+   "durationMs": 20254,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645478
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-17",
+   "kind": "highlight",
+   "title": "انما التوبة على الله"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 18,
+   "durationMs": 18094,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645403
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-18",
+   "kind": "highlight",
+   "title": "فقاتل في سبيل الله"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 19,
+   "durationMs": 22942,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645457
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-19",
+   "kind": "highlight",
+   "title": "ولا تهنوا في ابتغاء القوم"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 20,
+   "durationMs": 48022,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645463
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-20",
+   "kind": "highlight",
+   "title": "ان تعذبهم فانهم عبادك"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 21,
+   "durationMs": 62230,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645445
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-21",
+   "kind": "highlight",
+   "title": "أواخر سورة الأنعام"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 22,
+   "durationMs": 56518,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645433
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-22",
+   "kind": "highlight",
+   "title": "قد نعلم انه ليحزنك الذي يقولون"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 23,
+   "durationMs": 30982,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645505
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-23",
+   "kind": "highlight",
+   "title": "قل أغير الله أتخذ ولياً"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 24,
+   "durationMs": 44662,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645397
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-24",
+   "kind": "highlight",
+   "title": "قل من ينجيكم من ظلمات البر والبحر"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 25,
+   "durationMs": 31558,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645508
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-25",
+   "kind": "highlight",
+   "title": "من جاء بالحسنة"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 26,
+   "durationMs": 53878,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645466
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-26",
+   "kind": "highlight",
+   "title": "وان يمسسك الله بضر"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 27,
+   "durationMs": 62110,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645427
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-27",
+   "kind": "highlight",
+   "title": "وكذلك نري ابراهيم ملكوت السماوات والارض"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 28,
+   "durationMs": 26734,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645400
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-28",
+   "kind": "highlight",
+   "title": "اولم ينظروا في ملكوت السماوات والارض"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 29,
+   "durationMs": 25966,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645421
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-29",
+   "kind": "highlight",
+   "title": "قل لا املك لنفسي نفعا ولا ضرا"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 30,
+   "durationMs": 45838,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645472
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-30",
+   "kind": "highlight",
+   "title": "واتل عليهم نبا الذي اتيناه اياتنا"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 31,
+   "durationMs": 50902,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645526
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-31",
+   "kind": "highlight",
+   "title": "واختار موسى قومه سبعين"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 32,
+   "durationMs": 38110,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645499
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-32",
+   "kind": "highlight",
+   "title": "وجاوزنا ببني اسرائيل البحر"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 33,
+   "durationMs": 39694,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645502
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-33",
+   "kind": "highlight",
+   "title": "ولما رجع موسى إلى قومه"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 34,
+   "durationMs": 52630,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645424
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-34",
+   "kind": "highlight",
+   "title": "يا بني آدم خذوا زينتكم"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 35,
+   "durationMs": 61606,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645415
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-35",
+   "kind": "highlight",
+   "title": "اذ انتم بالعدوة الدنيا وهم بالعدوة القصوي"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 36,
+   "durationMs": 64414,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645412
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-36",
+   "kind": "highlight",
+   "title": "اذن تستغيثون ربكم"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 37,
+   "durationMs": 52462,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645484
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-37",
+   "kind": "highlight",
+   "title": "يا ايها لذين امنوا استجيبوا لله"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 38,
+   "durationMs": 53830,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645442
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-38",
+   "kind": "highlight",
+   "title": "ان الله اشتري من المؤمنين"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 39,
+   "durationMs": 32782,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645481
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-39",
+   "kind": "highlight",
+   "title": "قل لن يصيبنا الا ما كتب الله لنا"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 40,
+   "durationMs": 48454,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645448
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-40",
+   "kind": "highlight",
+   "title": "لقد تاب الله"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 41,
+   "durationMs": 58054,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645409
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-41",
+   "kind": "highlight",
+   "title": "ومنهم من عاهد الله"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 42,
+   "durationMs": 62686,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645496
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-42",
+   "kind": "highlight",
+   "title": "يا ايها الذين آمنوا اتقوا الله وكونوا مع الصادقين"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 43,
+   "durationMs": 75409,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645514
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-43",
+   "kind": "highlight",
+   "title": "الا ان لله ما في السماوات والارض"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 44,
+   "durationMs": 79197,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645517
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-44",
+   "kind": "highlight",
+   "title": "قل لا املك لنفسي ضراً ولا نفعاً"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 45,
+   "durationMs": 71073,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645520
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-45",
+   "kind": "highlight",
+   "title": "ومنهم من يؤمن به"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 46,
+   "durationMs": 38681,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645490
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-46",
+   "kind": "highlight",
+   "title": "ولو ان قرانا سيرت به الجبال"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 47,
+   "durationMs": 97352,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645493
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-47",
+   "kind": "highlight",
+   "title": "الم تر إلى الذين بدلوا نعمة الله"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 48,
+   "durationMs": 56444,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645439
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-48",
+   "kind": "highlight",
+   "title": "الم تر كيف ضرب الله مثلا"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 49,
+   "durationMs": 74573,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645451
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-49",
+   "kind": "highlight",
+   "title": "قالت لهم رسلهم"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 50,
+   "durationMs": 82018,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645460
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-50",
+   "kind": "highlight",
+   "title": "افمن يخلق كملا يخلق"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 51,
+   "durationMs": 131990,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645454
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-51",
+   "kind": "highlight",
+   "title": "أولم يروا إلى ما خلق الله من شيء"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 52,
+   "durationMs": 63628,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645418
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-52",
+   "kind": "highlight",
+   "title": "قد مكر الذين من قبلهم"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 53,
+   "durationMs": 79275,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645529
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-53",
+   "kind": "highlight",
+   "title": "والله خلقكم ثم يتوفاكم"
+  },
+  {
+   "seriesId": "hl1445",
+   "order": 54,
+   "durationMs": 118407,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2390645487
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1445-54",
+   "kind": "highlight",
+   "title": "ان الذين آمنوا وعملوا الصالحات"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 1,
+   "durationMs": 16246,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299342
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-01",
+   "kind": "highlight",
+   "title": "واذا سالك عبادي عني فاني قريب"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 2,
+   "durationMs": 44206,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299372
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-02",
+   "kind": "highlight",
+   "title": "ولتجدنهم احرص الناس على حياة"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 3,
+   "durationMs": 44230,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299408
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-03",
+   "kind": "highlight",
+   "title": "قل اللهم مالك الملك تؤتي الملك من تشاء"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 4,
+   "durationMs": 152566,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299354
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-04",
+   "kind": "highlight",
+   "title": "هنالك دعا زكريا ربه"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 5,
+   "durationMs": 47494,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299423
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-05",
+   "kind": "highlight",
+   "title": "وبدا لهم من الله مالم يكونوا يحتسبون"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 6,
+   "durationMs": 69478,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299339
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-06",
+   "kind": "highlight",
+   "title": "ولقد نصركم الله ببدر"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 7,
+   "durationMs": 70486,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299378
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-07",
+   "kind": "highlight",
+   "title": "الم تر إلى الذين قيل لهم كفوا ايديكم"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 8,
+   "durationMs": 39574,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299369
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-08",
+   "kind": "highlight",
+   "title": "لا خير في كثير من نجواهم"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 9,
+   "durationMs": 68734,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299453
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-09",
+   "kind": "highlight",
+   "title": "وما ارسلنا من رسول الا ليطاع باذن الله"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 10,
+   "durationMs": 28558,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299336
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-10",
+   "kind": "highlight",
+   "title": "ومن يطع الله"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 11,
+   "durationMs": 69622,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299381
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-11",
+   "kind": "highlight",
+   "title": "يستخفون من الناس ولا يستخفون من الله"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 12,
+   "durationMs": 32398,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299366
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-12",
+   "kind": "highlight",
+   "title": "لقد كفر الذين قالوا ان الله هو المسيح ابن مريم"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 13,
+   "durationMs": 111478,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299375
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-13",
+   "kind": "highlight",
+   "title": "ما تيسر من سورة المائدة"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 14,
+   "durationMs": 36214,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299450
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-14",
+   "kind": "highlight",
+   "title": "يا اهل الكتاب قد جاءكم رسولنا"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 15,
+   "durationMs": 34678,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299387
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-15",
+   "kind": "highlight",
+   "title": "قل اغير الله"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 16,
+   "durationMs": 21478,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299348
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-16",
+   "kind": "highlight",
+   "title": "وان يمسسك الله بضر"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 17,
+   "durationMs": 41902,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299393
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-17",
+   "kind": "highlight",
+   "title": "قل للذين كفروا ان ينتهوا"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 18,
+   "durationMs": 50734,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299351
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-18",
+   "kind": "highlight",
+   "title": "لقد تاب الله على النبي"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 19,
+   "durationMs": 31150,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299384
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-19",
+   "kind": "highlight",
+   "title": "لقد جاءكم رسول من انفسكم"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 20,
+   "durationMs": 56052,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299435
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-20",
+   "kind": "highlight",
+   "title": "الا ان اولياء الله لا خوف عليه ولا هم يحزنون"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 21,
+   "durationMs": 59396,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299333
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-21",
+   "kind": "highlight",
+   "title": "أواخر سورة يونس"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 22,
+   "durationMs": 43331,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299345
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-22",
+   "kind": "highlight",
+   "title": "فلولا كان قرية آمن"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 23,
+   "durationMs": 44402,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299432
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-23",
+   "kind": "highlight",
+   "title": "قل من يرزقكم من السماء والارض"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 24,
+   "durationMs": 56157,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299396
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-24",
+   "kind": "highlight",
+   "title": "هو الذي جعل لكم الليل"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 25,
+   "durationMs": 71700,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299402
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-25",
+   "kind": "highlight",
+   "title": "هو الذي يسيركم في البر والبحر"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 26,
+   "durationMs": 20395,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299456
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-26",
+   "kind": "highlight",
+   "title": "واذا اذقنا الناس رحمة"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 27,
+   "durationMs": 28258,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299441
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-27",
+   "kind": "highlight",
+   "title": "والله يدعوا إلى دار السلام"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 28,
+   "durationMs": 48059,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299411
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-28",
+   "kind": "highlight",
+   "title": "وجاوزنا ببني اسرائيل البحر"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 29,
+   "durationMs": 55661,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299357
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-29",
+   "kind": "highlight",
+   "title": "وقال فرعون أتنوني بكل ساحر عليم"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 30,
+   "durationMs": 39830,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299363
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-30",
+   "kind": "highlight",
+   "title": "وقال موسى انك اتيت فرعون"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 31,
+   "durationMs": 31837,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299399
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-31",
+   "kind": "highlight",
+   "title": "وما كان الناس الا امة"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 32,
+   "durationMs": 28833,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299426
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-32",
+   "kind": "highlight",
+   "title": "ام يقولون افتراه"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 33,
+   "durationMs": 23452,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299429
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-33",
+   "kind": "highlight",
+   "title": "ان الذين امنوا عملوا الصالحات واخبتوا"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 34,
+   "durationMs": 53989,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299390
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-34",
+   "kind": "highlight",
+   "title": "من كان يريد الحياة الدنيا وزينتها"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 35,
+   "durationMs": 67416,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299360
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-35",
+   "kind": "highlight",
+   "title": "واوحي إلى نوح انه لن يؤمن من قومك"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 36,
+   "durationMs": 59892,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299405
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-36",
+   "kind": "highlight",
+   "title": "وقال اركبوا فيها بسم الله مجريها"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 37,
+   "durationMs": 60023,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299420
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-37",
+   "kind": "highlight",
+   "title": "ولان اذقنا الانسان منا رحمة"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 38,
+   "durationMs": 62270,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299459
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-38",
+   "kind": "highlight",
+   "title": "ومن اظلم ممن افتري على الله كذبا"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 39,
+   "durationMs": 35651,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299417
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-39",
+   "kind": "highlight",
+   "title": "وجاءوا على قميصه بدم كذب"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 40,
+   "durationMs": 34919,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299438
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-40",
+   "kind": "highlight",
+   "title": "وراودته التي هو في بيتها"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 41,
+   "durationMs": 62426,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299444
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-41",
+   "kind": "highlight",
+   "title": "ورفع أبويه على العرش"
+  },
+  {
+   "seriesId": "hl1447",
+   "order": 42,
+   "durationMs": 47223,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2392299414
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "hl1447-42",
+   "kind": "highlight",
+   "title": "وشروه بثمن بخس"
+  },
+  {
+   "seriesId": "mihrab",
+   "order": 1,
+   "durationMs": 40990,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2335059173
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "mihrab-01",
+   "kind": "highlight",
+   "title": "ألم تر إلى الملأ من بني اسرائيل",
+   "duplicateOf": "hl1445-01"
+  },
+  {
+   "seriesId": "mihrab",
+   "order": 2,
+   "durationMs": 65230,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2335059170
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "mihrab-02",
+   "kind": "highlight",
+   "title": "أواخر سورة البقرة",
+   "duplicateOf": "hl1445-02"
+  },
+  {
+   "seriesId": "mihrab",
+   "order": 3,
+   "durationMs": 34558,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2335059152
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "mihrab-03",
+   "kind": "highlight",
+   "title": "اوكلما عاهدوا عهداً",
+   "duplicateOf": "hl1445-03"
+  },
+  {
+   "seriesId": "mihrab",
+   "order": 4,
+   "durationMs": 57934,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2335059161
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "mihrab-04",
+   "kind": "highlight",
+   "title": "آية الكرسي",
+   "duplicateOf": "hl1445-04"
+  },
+  {
+   "seriesId": "mihrab",
+   "order": 5,
+   "durationMs": 41158,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2335059155
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "mihrab-05",
+   "kind": "highlight",
+   "title": "ما ننسخ من آية",
+   "duplicateOf": "hl1445-05"
+  },
+  {
+   "seriesId": "mihrab",
+   "order": 6,
+   "durationMs": 15718,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2335059176
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "mihrab-06",
+   "kind": "highlight",
+   "title": "واذا سألك عبادي عني فاني قريب",
+   "duplicateOf": "hl1445-06"
+  },
+  {
+   "seriesId": "mihrab",
+   "order": 7,
+   "durationMs": 46582,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2335059149
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "mihrab-07",
+   "kind": "highlight",
+   "title": "وأقيموا الصلاة وآتوا الزكاة",
+   "duplicateOf": "hl1445-07"
+  },
+  {
+   "seriesId": "mihrab",
+   "order": 8,
+   "durationMs": 30046,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2335059167
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "mihrab-08",
+   "kind": "highlight",
+   "title": "ود كثير من أهل الكتاب لو يردونكم",
+   "duplicateOf": "hl1445-08"
+  },
+  {
+   "seriesId": "mihrab",
+   "order": 9,
+   "durationMs": 62662,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2335059158
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "mihrab-09",
+   "kind": "highlight",
+   "title": "وقال لهم نبيهم ان الله قد بعث لكم طالوت ملكاً",
+   "duplicateOf": "hl1445-09"
+  },
+  {
+   "seriesId": "mihrab",
+   "order": 10,
+   "durationMs": 59998,
+   "sources": [
+    {
+     "type": "soundcloud_widget",
+     "trackId": 2335059164
+    }
+   ],
+   "rights": {
+    "playback": "soundcloud_official_widget_only",
+    "download": "not_allowed",
+    "redistribution": "unknown_not_granted",
+    "license": "all_rights_reserved"
+   },
+   "id": "mihrab-10",
+   "kind": "highlight",
+   "title": "يا أيها الذين آمنوا استعينوا بالصبر والصلاة",
+   "duplicateOf": "hl1445-10"
+  }
+ ]
+}
