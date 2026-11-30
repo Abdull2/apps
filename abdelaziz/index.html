@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="ar">
 <head>
+  <meta name="robots" content="noindex">
   <!--
     If you are serving your web app in a path other than the root, change the
     href value below to reflect the base path you are serving from.
@@ -17,9 +18,11 @@
   <base href="/apps/abdelaziz/">
 
   <meta charset="UTF-8">
-  <meta name="robots" content="noindex">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="تلاوات الشيخ محمد عبد العزيز - تطبيق غير رسمي">
+  <meta name="description" content="أرشيف تلاوات الشيخ محمد عبد العزيز">
+  <meta name="theme-color" content="#F5F1E8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1514" media="(prefers-color-scheme: dark)">
+  <style>body{background:#F5F1E8}@media(prefers-color-scheme:dark){body{background:#0F1514}}</style>
 
   <!--
     Uncomment the tag below to lay the app out underneath the parts of the
@@ -36,7 +39,7 @@
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="محمد عبد العزيز">
+  <meta name="apple-mobile-web-app-title" content="تلاوات الشيخ محمد عبد العزيز">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
 
   <!-- Favicon -->
@@ -44,10 +47,11 @@
 
   <title>تلاوات الشيخ محمد عبد العزيز</title>
   <link rel="manifest" href="manifest.json">
-<style>#splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#111;color:#eee;font-family:system-ui,sans-serif;z-index:9;transition:opacity .4s}#splash img{width:112px;height:112px;border-radius:24px;object-fit:cover}#splash b{font-size:19px}#splash span{font-size:14px;opacity:.7}</style>
 </head>
 <body>
-  <div id="splash" dir="rtl"><img src="icons/Icon-192.png" alt=""><b>الشيخ محمد عبد العزيز</b><span>جاري التحميل…</span></div><script>window.addEventListener('flutter-first-frame',function(){var s=document.getElementById('splash');if(s){s.style.opacity=0;setTimeout(function(){s.remove()},450)}});</script>
+<style>#splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#111;color:#eee;font-family:system-ui,sans-serif;z-index:9;transition:opacity .4s}#splash img{width:112px;height:112px;border-radius:24px;object-fit:cover}#splash b{font-size:19px}#splash span{font-size:14px;opacity:.7}</style>
+<div id="splash" dir="rtl"><img src="icons/Icon-192.png" alt=""><b>تلاوات الشيخ محمد عبد العزيز</b><span>جاري التحميل…</span></div><script>window.addEventListener('flutter-first-frame',function(){var s=document.getElementById('splash');if(s){s.style.opacity=0;setTimeout(function(){s.remove()},450)}});</script>
+
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
