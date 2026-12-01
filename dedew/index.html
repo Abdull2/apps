@@ -1,6 +1,7 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar">
 <head>
+  <meta name="robots" content="noindex">
   <!--
     If you are serving your web app in a path other than the root, change the
     href value below to reflect the base path you are serving from.
@@ -17,7 +18,6 @@
   <base href="/apps/dedew/">
 
   <meta charset="UTF-8">
-  <meta name="robots" content="noindex">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <meta name="description" content="دروس الشيخ محمد الحسن الددو">
 
@@ -44,10 +44,34 @@
 
   <title>دروس الشيخ محمد الحسن الددو</title>
   <link rel="manifest" href="manifest.json">
-<style>#splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#111;color:#eee;font-family:system-ui,sans-serif;z-index:9;transition:opacity .4s}#splash img{width:112px;height:112px;border-radius:24px;object-fit:cover}#splash b{font-size:19px}#splash span{font-size:14px;opacity:.7}</style>
+  <style>
+    html,body{margin:0;height:100%;background:#F1E5CA;font-family:serif}
+    #splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;color:#2B3C8E;text-align:center;padding:24px;box-sizing:border-box}
+    #splash .ring{width:44px;height:44px;border:4px solid #D9B97C;border-top-color:#2B3C8E;border-radius:50%;animation:sp 1s linear infinite}
+    @keyframes sp{to{transform:rotate(360deg)}}
+    #splash button{font-size:18px;padding:12px 28px;border-radius:12px;border:0;background:#2B3C8E;color:#F6E9C8;min-height:48px}
+    #splash .err{display:none;flex-direction:column;align-items:center;gap:14px}
+  </style>
 </head>
 <body>
-  <div id="splash" dir="rtl"><img src="icons/Icon-192.png" alt=""><b>الشيخ محمد الحسن الددو</b><span>جاري التحميل…</span></div><script>window.addEventListener('flutter-first-frame',function(){var s=document.getElementById('splash');if(s){s.style.opacity=0;setTimeout(function(){s.remove()},450)}});</script>
+  <div id="splash" role="status" aria-live="polite">
+    <div class="ring" id="ring"></div>
+    <div id="msg">جارٍ التحميل…</div>
+    <div class="err" id="err"><div>تعذّر تحميل التطبيق. تحقّق من الاتصال ثم أعد المحاولة. بياناتك المحفوظة على جهازك لم تُمَسّ.</div><button id="retry" type="button">إعادة المحاولة</button></div>
+  </div>
+  <script>
+    (function(){
+      var done=false;
+      function hide(){done=true;var e=document.getElementById('splash');if(e)e.style.display='none';}
+      window.addEventListener('flutter-first-frame',hide);
+      document.getElementById('retry').onclick=function(){location.reload();};
+      setTimeout(function(){if(done)return;
+        document.getElementById('ring').style.display='none';
+        document.getElementById('msg').style.display='none';
+        document.getElementById('err').style.display='flex';},20000);
+    })();
+  </script>
+  <noscript>يلزم تفعيل جافاسكربت لتشغيل التطبيق.</noscript>
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader

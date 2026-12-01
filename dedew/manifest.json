@@ -6,7 +6,7 @@
   "background_color": "#F1E5CA",
   "theme_color": "#2B3C8E",
   "description": "دروس الشيخ محمد الحسن الددو",
-  "orientation": "portrait-primary",
+  "orientation": "any",
   "prefer_related_applications": false,
   "icons": [
     {
