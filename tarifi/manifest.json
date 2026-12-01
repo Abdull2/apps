@@ -1,8 +1,12 @@
 {
     "name": "دروس الشيخ عبد العزيز الطريفي",
     "short_name": "دروس الشيخ عبد العزيز الطريفي",
+    "id": "/apps/tarifi/",
     "start_url": ".",
+    "scope": ".",
     "display": "standalone",
+    "lang": "ar",
+    "dir": "rtl",
     "background_color": "#571F2E",
     "theme_color": "#571F2E",
     "description": "دروس الشيخ عبد العزيز الطريفي - تطبيق غير رسمي",

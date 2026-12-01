@@ -2,61 +2,160 @@
 <html lang="ar">
 <head>
   <meta name="robots" content="noindex">
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
-  <base href="/apps/tarifi/">
-
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <base href="/apps/tarifi/">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="description" content="دروس الشيخ عبد العزيز الطريفي - تطبيق غير رسمي">
+  <meta name="theme-color" content="#571F2E">
 
-  <!--
-    Uncomment the tag below to lay the app out underneath the parts of the
-    screen that the device obstructs, such as a display cutout, the rounded
-    corners of the screen, or a home indicator.
-
-    Without it, the browser keeps the app clear of them, and `SafeArea` and
-    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
-    screen, and it is up to the app to keep its own content out of the way,
-    which is what `SafeArea` is for.
-  -->
-  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
-
-  <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
   <meta name="apple-mobile-web-app-title" content="دروس الشيخ عبد العزيز الطريفي">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-  <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png"/>
 
   <title>دروس الشيخ عبد العزيز الطريفي</title>
   <link rel="manifest" href="manifest.json">
+
+  <style>
+    html, body { margin: 0; padding: 0; height: 100%; background: #571F2E; }
+    #splash {
+      position: fixed; inset: 0; z-index: 9;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 14px; padding: 24px; text-align: center;
+      background: #571F2E; color: #F0E8D4;
+      font-family: "Amiri", "Segoe UI", system-ui, -apple-system, sans-serif;
+      transition: opacity .4s ease;
+    }
+    #splash img { width: 112px; height: 112px; border-radius: 26px; object-fit: cover; box-shadow: 0 6px 24px rgba(0,0,0,.28); }
+    #splash b { font-size: 19px; font-weight: 700; }
+    #splash .note { font-size: 14px; opacity: .82; max-width: 22em; line-height: 1.7; }
+    #splash .spin {
+      width: 22px; height: 22px; border-radius: 50%;
+      border: 2px solid rgba(240,232,212,.28); border-top-color: #A98B4F;
+      animation: spin 1s linear infinite;
+    }
+    #splash .actions { display: flex; gap: 10px; }
+    #splash button {
+      font: inherit; font-size: 14px; cursor: pointer;
+      padding: 9px 20px; border-radius: 10px;
+      color: #F0E8D4; background: rgba(240,232,212,.10);
+      border: 1px solid rgba(240,232,212,.45);
+    }
+    #splash button:focus-visible { outline: 2px solid #A98B4F; outline-offset: 2px; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { #splash .spin { animation: none; } }
+  </style>
 </head>
 <body>
-<style>#splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#111;color:#eee;font-family:system-ui,sans-serif;z-index:9;transition:opacity .4s}#splash img{width:112px;height:112px;border-radius:24px;object-fit:cover}#splash b{font-size:19px}#splash span{font-size:14px;opacity:.7}</style>
-<div id="splash" dir="rtl"><img src="icons/Icon-192.png" alt=""><b>دروس الشيخ عبد العزيز الطريفي</b><span>جاري التحميل…</span></div><script>window.addEventListener('flutter-first-frame',function(){var s=document.getElementById('splash');if(s){s.style.opacity=0;setTimeout(function(){s.remove()},450)}});</script>
+  <div id="splash" role="status" aria-live="polite">
+    <img src="icons/Icon-192.png" alt="">
+    <b>دروس الشيخ عبد العزيز الطريفي</b>
+    <div class="spin" id="splash-spin" aria-hidden="true"></div>
+    <div class="note" id="splash-note">جاري التحميل…</div>
+    <div class="actions" id="splash-actions" hidden>
+      <button type="button" id="splash-retry">إعادة المحاولة</button>
+    </div>
+  </div>
+  <noscript>
+    <div style="position:fixed;inset:0;background:#571F2E;color:#F0E8D4;display:flex;align-items:center;justify-content:center;padding:24px;font-family:system-ui,sans-serif;text-align:center">
+      هذا التطبيق يحتاج تشغيل JavaScript في المتصفح.
+    </div>
+  </noscript>
 
-  <!--
-    You can customize the "flutter_bootstrap.js" script.
-    This is useful to provide a custom configuration to the Flutter loader
-    or to give the user feedback during the initialization process.
-
-    For more details:
-    * https://docs.flutter.dev/platform-integration/web/initialization
-  -->
   <script src="flutter_bootstrap.js" async></script>
+
+  <script>
+    (function () {
+      var splash = document.getElementById('splash');
+      var note = document.getElementById('splash-note');
+      var spin = document.getElementById('splash-spin');
+      var actions = document.getElementById('splash-actions');
+      var retry = document.getElementById('splash-retry');
+      var done = false;
+      var slowTimer = null;
+      var failTimer = null;
+
+      function hide() {
+        if (done) return;
+        done = true;
+        clearTimeout(slowTimer);
+        clearTimeout(failTimer);
+        if (!splash) return;
+        splash.style.opacity = '0';
+        setTimeout(function () {
+          if (splash && splash.parentNode) splash.parentNode.removeChild(splash);
+        }, 450);
+      }
+
+      // الحالة العادية: تُرفع شاشة الانتظار عند أول إطار من التطبيق.
+      window.addEventListener('flutter-first-frame', hide);
+
+      function slow() {
+        if (done) return;
+        note.textContent = 'التحميل يستغرق وقتًا أطول من المعتاد… يمكنك الانتظار أو إعادة المحاولة.';
+        actions.hidden = false;
+      }
+
+      function fail(message) {
+        if (done) return;
+        note.textContent = message;
+        actions.hidden = false;
+        if (spin) spin.style.display = 'none';
+      }
+
+      // مخرج آمن: لا تبقى شاشة انتظار بلا نهاية.
+      slowTimer = setTimeout(slow, 12000);
+      failTimer = setTimeout(function () {
+        fail(navigator.onLine === false
+          ? 'لا يوجد اتصال بالإنترنت. تحقّق من الشبكة ثم أعد المحاولة.'
+          : 'تعذّر تحميل التطبيق. تحقّق من الاتصال ثم أعد المحاولة.');
+      }, 45000);
+
+      // فشل تحميل أي ملف أساسي (سكربت/أنماط) يظهر رسالة بدل شاشة صامتة.
+      window.addEventListener('error', function (e) {
+        var t = e && e.target;
+        if (t && t.tagName && (t.tagName === 'SCRIPT' || t.tagName === 'LINK')) {
+          fail('تعذّر تحميل ملفات التطبيق. تحقّق من الاتصال ثم أعد المحاولة.');
+        }
+      }, true);
+
+      window.addEventListener('offline', function () {
+        if (!done) note.textContent = 'لا يوجد اتصال بالإنترنت…';
+      });
+
+      // إعادة محاولة آمنة: تُفرّغ نسخة التطبيق المخزّنة فقط،
+      // ولا تمس مفضّلتك ولا مواضع الاستماع (محفوظة في تخزين المتصفح المحلي).
+      function hardRetry() {
+        var jobs = [];
+        try {
+          if (window.caches) {
+            jobs.push(caches.keys().then(function (keys) {
+              return Promise.all(keys.map(function (k) { return caches.delete(k); }));
+            }));
+          }
+        } catch (e) {}
+        try {
+          if ('serviceWorker' in navigator) {
+            jobs.push(navigator.serviceWorker.getRegistrations().then(function (rs) {
+              return Promise.all(rs.map(function (r) { return r.unregister(); }));
+            }));
+          }
+        } catch (e) {}
+        Promise.all(jobs).catch(function () {}).then(function () {
+          location.reload();
+        });
+      }
+      if (retry) retry.addEventListener('click', hardRetry);
+
+      // مخزن التطبيق للعمل دون اتصال (لا يشمل الصوت).
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('sw.js', { scope: './' }).catch(function () {});
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
