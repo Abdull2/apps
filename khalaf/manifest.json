@@ -6,7 +6,7 @@
   "background_color": "#0E4A3E",
   "theme_color": "#0E4A3E",
   "description": "تلاوات الشيخ محمد خلف - تطبيق غير رسمي",
-  "orientation": "portrait-primary",
+  "orientation": "any",
   "prefer_related_applications": false,
   "icons": [
     {

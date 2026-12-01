@@ -45,11 +45,26 @@
   <meta name="theme-color" content="#0E4A3E">
   <title>تلاوات الشيخ محمد خلف</title>
   <link rel="manifest" href="manifest.json">
+  <style>
+    html,body{margin:0;background:#F3F0E9}
+    #boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+      font-family:system-ui,-apple-system,sans-serif;color:#26343A;background:#F3F0E9;z-index:10;text-align:center;padding:24px}
+    #boot .t{font-size:26px;font-weight:700;margin-bottom:10px}
+    #boot .s{font-size:15px;color:#4F5E63}
+    #boot button{margin-top:18px;font-size:16px;padding:12px 22px;border-radius:14px;border:0;background:#0E4A3E;color:#fff;display:none}
+  </style>
 </head>
 <body>
 <style>#splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#111;color:#eee;font-family:system-ui,sans-serif;z-index:9;transition:opacity .4s}#splash img{width:112px;height:112px;border-radius:24px;object-fit:cover}#splash b{font-size:19px}#splash span{font-size:14px;opacity:.7}</style>
 <div id="splash" dir="rtl"><img src="icons/Icon-192.png" alt=""><b>تلاوات الشيخ محمد خلف</b><span>جاري التحميل…</span></div><script>window.addEventListener('flutter-first-frame',function(){var s=document.getElementById('splash');if(s){s.style.opacity=0;setTimeout(function(){s.remove()},450)}});</script>
 
+  <div id="boot"><div class="t">تلاوات الشيخ محمد خلف</div><div class="s" id="bootmsg">جارٍ التحميل…</div><button id="bootbtn" onclick="location.reload()">إعادة المحاولة</button></div>
+  <script>
+    window.addEventListener('flutter-first-frame',function(){var b=document.getElementById('boot');if(b)b.remove();});
+    setTimeout(function(){var b=document.getElementById('boot');if(!b)return;
+      document.getElementById('bootmsg').textContent='التحميل يستغرق وقتًا أطول من المعتاد. تحقق من اتصال الإنترنت ثم أعد المحاولة.';
+      document.getElementById('bootbtn').style.display='inline-block';},20000);
+  </script>
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
