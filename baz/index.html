@@ -21,22 +21,10 @@
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <meta name="description" content="دروس وخطب وتلاوات الشيخ محمد عبد العظيم الباز - تطبيق مستقل غير رسمي">
 
-  <!--
-    Uncomment the tag below to lay the app out underneath the parts of the
-    screen that the device obstructs, such as a display cutout, the rounded
-    corners of the screen, or a home indicator.
-
-    Without it, the browser keeps the app clear of them, and `SafeArea` and
-    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
-    screen, and it is up to the app to keep its own content out of the way,
-    which is what `SafeArea` is for.
-  -->
-  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
-
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="baz_lessons">
+  <meta name="apple-mobile-web-app-title" content="دروس الباز">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
 
   <!-- Favicon -->
@@ -44,19 +32,67 @@
 
   <title>دروس الشيخ محمد الباز</title>
   <link rel="manifest" href="manifest.json">
+  <style>
+    #baz-loader {
+      position: fixed; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 16px;
+      background: #39431F; color: #F5F1E6; font-family: sans-serif;
+      text-align: center; padding: 24px; z-index: 9999;
+    }
+    #baz-loader .ring {
+      width: 42px; height: 42px; border-radius: 50%;
+      border: 3px solid rgba(245, 241, 230, 0.25);
+      border-top-color: #F5F1E6;
+      animation: baz-spin 0.9s linear infinite;
+    }
+    @keyframes baz-spin { to { transform: rotate(360deg); } }
+    #baz-loader .err { display: none; max-width: 320px; line-height: 1.9; font-size: 15px; }
+    #baz-loader button {
+      display: none; margin-top: 4px; padding: 10px 28px; font-size: 15px;
+      color: #39431F; background: #F5F1E6; border: 0; border-radius: 10px; cursor: pointer;
+    }
+    #baz-loader.failed .ring, #baz-loader.failed .wait { display: none; }
+    #baz-loader.failed .err, #baz-loader.failed button { display: block; }
+  </style>
 </head>
 <body>
 <style>#splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#111;color:#eee;font-family:system-ui,sans-serif;z-index:9;transition:opacity .4s}#splash img{width:112px;height:112px;border-radius:24px;object-fit:cover}#splash b{font-size:19px}#splash span{font-size:14px;opacity:.7}</style>
 <div id="splash" dir="rtl"><img src="icons/Icon-192.png" alt=""><b>دروس الشيخ محمد الباز</b><span>جاري التحميل…</span></div><script>window.addEventListener('flutter-first-frame',function(){var s=document.getElementById('splash');if(s){s.style.opacity=0;setTimeout(function(){s.remove()},450)}});</script>
 
   <!--
-    You can customize the "flutter_bootstrap.js" script.
-    This is useful to provide a custom configuration to the Flutter loader
-    or to give the user feedback during the initialization process.
-
-    For more details:
-    * https://docs.flutter.dev/platform-integration/web/initialization
+    شاشة الانتظار تزول عند flutter-first-frame. إن لم يصل الحدث خلال المهلة
+    (انقطاع الشبكة أو فشل تحميل JS/WASM/الخطوط) تظهر رسالة وزر إعادة محاولة
+    بدل شاشة معلّقة بلا مخرج. إعادة التحميل آمنة: لا بيانات تُفقد لأن
+    البيانات كلها في تخزين المتصفح المحلي.
   -->
+  <div id="baz-loader" role="status">
+    <div class="ring"></div>
+    <div class="wait">جارٍ التحميل…</div>
+    <div class="err">تعذّر تحميل التطبيق. تحقق من اتصالك بالإنترنت ثم أعد المحاولة.</div>
+    <button type="button" onclick="window.location.reload()">إعادة المحاولة</button>
+  </div>
+  <script>
+    (function () {
+      var loader = document.getElementById('baz-loader');
+      var settled = false;
+      window.addEventListener('flutter-first-frame', function () {
+        settled = true;
+        if (loader && loader.parentNode) loader.parentNode.removeChild(loader);
+      });
+      window.setTimeout(function () {
+        if (!settled && loader) loader.classList.add('failed');
+      }, 25000);
+      // تنظيف أي تسجيلات Service Worker سابقة لهذا التطبيق فقط (نطاق /apps/baz/).
+      // لا نمسّ تسجيلات أو كاش التطبيقات الأخرى على الأصل المشترك.
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.getRegistrations().then(function (rs) {
+          rs.forEach(function (r) {
+            if (r.scope.indexOf('/apps/baz/') !== -1) r.unregister();
+          });
+        }).catch(function () {});
+      }
+    })();
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>

@@ -1,6 +1,8 @@
 {
     "name": "دروس الشيخ محمد الباز",
     "short_name": "دروس الباز",
+    "lang": "ar",
+    "dir": "rtl",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#39431F",
