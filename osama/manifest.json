@@ -6,7 +6,9 @@
     "background_color": "#4A5430",
     "theme_color": "#55613A",
     "description": "دروس الشيخ أسامة عبد العظيم - تطبيق غير رسمي",
-    "orientation": "portrait-primary",
+    "orientation": "any",
+    "lang": "ar",
+    "dir": "rtl",
     "prefer_related_applications": false,
     "icons": [
         {

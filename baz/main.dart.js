@@ -30357,7 +30357,7 @@ case 9:s=12
 return A.e(m.G6(),$async$zA)
 case 12:l=b
 k=A.aNc(h.a(B.b1.ud(l,null)))
-if(k.a>g.a){q=k
+if(k.a>=g.a){q=k
 s=1
 break}case 10:p=2
 s=7
@@ -50823,7 +50823,7 @@ for(s=m.c,r=s.r,q=r.length,p=0;p<r.length;r.length===q||(0,A.x)(r),++p){o=r[p]
 l.push(A.iI(n,!0,n,B.JU,n,new A.ahZ(m,o),n,A.bx(o.a,n,n,n,n,B.YR,n,n),n))}l.push(B.kb)
 l.push(A.iI(n,n,n,B.JT,n,new A.ai_(a),B.a0G,B.a10,n))
 l.push(B.W3)
-l.push(A.hL(A.bx("\u0627\u0644\u0625\u0635\u062f\u0627\u0631 1.0 \xb7 "+s.w.a+" \u0645\u0627\u062f\u0629 \u0635\u0648\u062a\u064a\u0629",n,n,n,n,A.dc(n,n,A.U(a).ax.k3.dl(0.45),n,n,n,n,n,n,n,n,11,n,n,n,n,n,!0,n,n,n,n,n,n,n,n),n,n),n,n))
+l.push(A.hL(A.bx("\u0627\u0644\u0625\u0635\u062f\u0627\u0631 1.0.1 \xb7 "+s.w.a+" \u0645\u0627\u062f\u0629 \u0635\u0648\u062a\u064a\u0629",n,n,n,n,A.dc(n,n,A.U(a).ax.k3.dl(0.45),n,n,n,n,n,n,n,n,11,n,n,n,n,n,!0,n,n,n,n,n,n,n,n),n,n),n,n))
 return A.aey(l,B.c6)},
 $S:171}
 A.ahX.prototype={

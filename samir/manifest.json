@@ -6,7 +6,7 @@
   "background_color": "#0B1426",
   "theme_color": "#0B1426",
   "description": "تطبيق غير رسمي للاستماع إلى دروس الشيخ سمير مصطفى",
-  "orientation": "portrait-primary",
+  "orientation": "any",
   "prefer_related_applications": false,
   "icons": [
     {
