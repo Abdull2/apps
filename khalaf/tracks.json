@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "sections": [
   {
    "id": "1445a6",
@@ -76,7 +76,7 @@
      "surah_no": 6,
      "scope": "partial",
      "scope_note": "ما تيسر - الجزء 1",
-     "duration_ms": null,
+     "duration_ms": 1255418,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/006%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D8%B9%D8%A7%D9%85%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%201%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -88,7 +88,7 @@
      "surah_no": 6,
      "scope": "partial",
      "scope_note": "ما تيسر - الجزء 2",
-     "duration_ms": null,
+     "duration_ms": 1129795,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/006%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D8%B9%D8%A7%D9%85%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%202%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -100,7 +100,7 @@
      "surah_no": 7,
      "scope": "partial",
      "scope_note": "ما تيسر - الجزء 1",
-     "duration_ms": null,
+     "duration_ms": 1154429,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/007%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B9%D8%B1%D8%A7%D9%81%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%201%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -112,7 +112,7 @@
      "surah_no": 7,
      "scope": "partial",
      "scope_note": "ما تيسر - الجزء 2",
-     "duration_ms": null,
+     "duration_ms": 1227049,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/007%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B9%D8%B1%D8%A7%D9%81%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%202%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -124,7 +124,7 @@
      "surah_no": 8,
      "scope": "partial",
      "scope_note": "ما تيسر",
-     "duration_ms": null,
+     "duration_ms": 561554,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/008%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D9%81%D8%A7%D9%84%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -136,7 +136,7 @@
      "surah_no": 10,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 1908009,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/010%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%8A%D9%88%D9%86%D8%B3%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -148,7 +148,7 @@
      "surah_no": 11,
      "scope": "partial",
      "scope_note": "ما تيسر",
-     "duration_ms": null,
+     "duration_ms": 1058377,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/011%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%87%D9%88%D8%AF%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -160,7 +160,7 @@
      "surah_no": 12,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 2178533,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/012%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%8A%D9%88%D8%B3%D9%81%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -172,7 +172,7 @@
      "surah_no": 13,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 952058,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/013%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B1%D8%B9%D8%AF%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -184,7 +184,7 @@
      "surah_no": 14,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 937822,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/014%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -196,7 +196,7 @@
      "surah_no": 15,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 714684,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/015%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AC%D8%B1%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -208,7 +208,7 @@
      "surah_no": 16,
      "scope": "partial",
      "scope_note": "ما تيسر",
-     "duration_ms": null,
+     "duration_ms": 968515,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/016%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D8%AD%D9%84%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -220,7 +220,7 @@
      "surah_no": 17,
      "scope": "partial",
      "scope_note": "ما تيسر",
-     "duration_ms": null,
+     "duration_ms": 757603,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/017%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A1%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -232,7 +232,7 @@
      "surah_no": 18,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 1795604,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/018%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D9%81%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -244,7 +244,7 @@
      "surah_no": 19,
      "scope": "partial",
      "scope_note": "ما تيسر",
-     "duration_ms": null,
+     "duration_ms": 439170,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/019%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%85%D8%B1%D9%8A%D9%85%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -256,7 +256,7 @@
      "surah_no": 20,
      "scope": "partial",
      "scope_note": "ما تيسر",
-     "duration_ms": null,
+     "duration_ms": 918831,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/020%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%B7%D9%87%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -268,7 +268,7 @@
      "surah_no": 21,
      "scope": "partial",
      "scope_note": "ما تيسر",
-     "duration_ms": null,
+     "duration_ms": 939441,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/021%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D9%8A%D8%A7%D8%A1%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -280,7 +280,7 @@
      "surah_no": 22,
      "scope": "partial",
      "scope_note": "ما تيسر",
-     "duration_ms": null,
+     "duration_ms": 743079,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/022%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AC%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -292,7 +292,7 @@
      "surah_no": 23,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 1247529,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/023%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%A4%D9%85%D9%86%D9%88%D9%86%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -304,7 +304,7 @@
      "surah_no": 24,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 67709,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/024%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D9%88%D8%B1%20%28%D8%A3%D9%88%D8%A7%D8%A6%D9%84%20%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D8%A9%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -316,7 +316,7 @@
      "surah_no": 24,
      "scope": "partial",
      "scope_note": "ما تيسر",
-     "duration_ms": null,
+     "duration_ms": 477492,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/024%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D9%88%D8%B1%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -328,7 +328,7 @@
      "surah_no": 25,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 1067937,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/025%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D9%82%D8%A7%D9%86%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -340,7 +340,7 @@
      "surah_no": 26,
      "scope": "partial",
      "scope_note": "ما تيسر",
-     "duration_ms": null,
+     "duration_ms": 570070,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/026%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D8%A7%D8%A1%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -352,7 +352,7 @@
      "surah_no": 27,
      "scope": "partial",
      "scope_note": "ما تيسر",
-     "duration_ms": null,
+     "duration_ms": 1229061,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/027%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D9%85%D9%84%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -364,7 +364,7 @@
      "surah_no": 28,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 1706396,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/028%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%82%D8%B5%D8%B5%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -376,7 +376,7 @@
      "surah_no": 29,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 1144200,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/029%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B9%D9%86%D9%83%D8%A8%D9%88%D8%AA%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -388,7 +388,7 @@
      "surah_no": 30,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 989622,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/030%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B1%D9%88%D9%85%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -400,7 +400,7 @@
      "surah_no": 31,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 569626,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/031%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%84%D9%82%D9%85%D8%A7%D9%86%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -412,7 +412,7 @@
      "surah_no": 32,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 386612,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/032%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B3%D8%AC%D8%AF%D8%A9%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -424,7 +424,7 @@
      "surah_no": 33,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 1442873,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/033%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D8%AD%D8%B2%D8%A7%D8%A8%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -436,7 +436,7 @@
      "surah_no": 35,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 938866,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/035%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%81%D8%A7%D8%B7%D8%B1%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -448,7 +448,7 @@
      "surah_no": 36,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 847255,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/036%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%8A%D8%B3%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -460,7 +460,7 @@
      "surah_no": 37,
      "scope": "partial",
      "scope_note": "ما تيسر",
-     "duration_ms": null,
+     "duration_ms": 619702,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/037%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B5%D8%A7%D9%81%D8%A7%D8%AA%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -472,7 +472,7 @@
      "surah_no": 38,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 830040,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/038%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%B5%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -484,7 +484,7 @@
      "surah_no": 39,
      "scope": "partial",
      "scope_note": "ما تيسر",
-     "duration_ms": null,
+     "duration_ms": 651389,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/039%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B2%D9%85%D8%B1%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -496,7 +496,7 @@
      "surah_no": 40,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 1373928,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/040%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%BA%D8%A7%D9%81%D8%B1%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -508,7 +508,7 @@
      "surah_no": 41,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 993552,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/041%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%81%D8%B5%D9%84%D8%AA%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -520,7 +520,7 @@
      "surah_no": 42,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 980845,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/042%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B4%D9%88%D8%B1%D9%89%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -532,7 +532,7 @@
      "surah_no": 43,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 1019271,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/043%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B2%D8%AE%D8%B1%D9%81%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -544,7 +544,7 @@
      "surah_no": 44,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 438595,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/044%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AF%D8%AE%D8%A7%D9%86%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -556,7 +556,7 @@
      "surah_no": 45,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 597106,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/045%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D8%A7%D8%AB%D9%8A%D8%A9%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -568,7 +568,7 @@
      "surah_no": 46,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 667080,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/046%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D8%AD%D9%82%D8%A7%D9%81%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -580,7 +580,7 @@
      "surah_no": 49,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 401475,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/049%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AC%D8%B1%D8%A7%D8%AA%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -592,7 +592,7 @@
      "surah_no": 50,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 399072,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/050%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%82%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -604,7 +604,7 @@
      "surah_no": 51,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 413309,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/051%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B0%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -616,7 +616,7 @@
      "surah_no": 52,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 397217,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/052%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B7%D9%88%D8%B1%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -628,7 +628,7 @@
      "surah_no": 56,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 475872,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/056%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%88%D8%A7%D9%82%D8%B9%D8%A9%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -640,7 +640,7 @@
      "surah_no": 57,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 660924,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/057%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AF%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -652,7 +652,7 @@
      "surah_no": 58,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 529972,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/058%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D8%AF%D9%84%D8%A9%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -664,7 +664,7 @@
      "surah_no": 59,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 45400,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/059%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AD%D8%B4%D8%B1%20%28%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D8%A9%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -676,7 +676,7 @@
      "surah_no": 61,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 246151,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/061%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B5%D9%81%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -688,7 +688,7 @@
      "surah_no": 62,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 173479,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/062%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -700,7 +700,7 @@
      "surah_no": 63,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 178625,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/063%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%81%D9%82%D9%88%D9%86%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -712,7 +712,7 @@
      "surah_no": 64,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 234370,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/064%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D8%BA%D8%A7%D8%A8%D9%86%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -724,7 +724,7 @@
      "surah_no": 65,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 293825,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/065%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D9%82%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -736,7 +736,7 @@
      "surah_no": 66,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 268800,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/066%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D9%85%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -748,7 +748,7 @@
      "surah_no": 68,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 383400,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/068%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%82%D9%84%D9%85%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -760,7 +760,7 @@
      "surah_no": 69,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 367464,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/069%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AD%D8%A7%D9%82%D8%A9%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -772,7 +772,7 @@
      "surah_no": 70,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 309864,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/070%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B1%D8%AC%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -784,7 +784,7 @@
      "surah_no": 71,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 273672,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/071%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%86%D9%88%D8%AD%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -796,7 +796,7 @@
      "surah_no": 72,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 336648,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/072%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D9%86%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -808,7 +808,7 @@
      "surah_no": 73,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 238944,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/073%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%B2%D9%85%D9%84%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -820,7 +820,7 @@
      "surah_no": 74,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 319272,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/074%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%AF%D8%AB%D8%B1%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -832,7 +832,7 @@
      "surah_no": 75,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 200112,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/075%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D9%85%D8%A9%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -844,7 +844,7 @@
      "surah_no": 76,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 319608,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/076%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -856,7 +856,7 @@
      "surah_no": 77,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 281255,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/077%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%B1%D8%B3%D9%84%D8%A7%D8%AA%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -868,7 +868,7 @@
      "surah_no": null,
      "scope": "unspecified",
      "scope_note": "جزء عمّ",
-     "duration_ms": null,
+     "duration_ms": 3017848,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/%D8%AC%D8%B2%D8%A1%20%D8%B9%D9%85%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -880,9 +880,66 @@
      "surah_no": null,
      "scope": "unspecified",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 721293,
      "type": "dua",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/%D8%AF%D8%B9%D8%A7%D8%A1%20%D8%AE%D8%AA%D9%85%20%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    }
+   ]
+  },
+  {
+   "id": "1445a7",
+   "title": "مميزات رمضان 1445 هـ - مسجد الريان",
+   "kind": "مميزات رمضان",
+   "hijri_year": "1445",
+   "mosque": "مسجد الريان",
+   "tracks": [
+    {
+     "id": 2394917370,
+     "order": 1,
+     "source_title": "من كان يريد العاجلة | مميزات رمضان 1445 هجرياً - مسجد الريان | الشيخ محمد خلف حفظه الله",
+     "short_title": "من كان يريد العاجلة",
+     "surah_no": null,
+     "scope": "unspecified",
+     "scope_note": null,
+     "duration_ms": 67526,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/%D9%85%D9%85%D9%8A%D8%B2%D8%A7%D8%AA/%D9%85%D9%86%20%D9%83%D8%A7%D9%86%20%D9%8A%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B9%D8%A7%D8%AC%D9%84%D8%A9%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2419343292,
+     "order": 2,
+     "source_title": "أمن يجيب المضطر اذا دعاه | مميزات رمضان 1445 هجرياً - مسجد الريان | الشيخ محمد خلف حفظه الله",
+     "short_title": "أمن يجيب المضطر اذا دعاه",
+     "surah_no": null,
+     "scope": "unspecified",
+     "scope_note": null,
+     "duration_ms": 111333,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/%D9%85%D9%85%D9%8A%D8%B2%D8%A7%D8%AA/%D8%A3%D9%85%D9%86%20%D9%8A%D8%AC%D9%8A%D8%A8%20%D8%A7%D9%84%D9%85%D8%B6%D8%B7%D8%B1%20%D8%A7%D8%B0%D8%A7%20%D8%AF%D8%B9%D8%A7%D9%87.mp3"
+    },
+    {
+     "id": 2419343319,
+     "order": 3,
+     "source_title": "قالت الأعراب آمنا | مميزات رمضان 1445 هجرياً - مسجد الريان | الشيخ محمد خلف حفظه الله",
+     "short_title": "قالت الأعراب آمنا",
+     "surah_no": null,
+     "scope": "unspecified",
+     "scope_note": null,
+     "duration_ms": 97201,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/%D9%85%D9%85%D9%8A%D8%B2%D8%A7%D8%AA/%D9%82%D8%A7%D9%84%D8%AA%20%D8%A7%D9%84%D8%A3%D8%B9%D8%B1%D8%A7%D8%A8%20%D8%A2%D9%85%D9%86%D8%A7.mp3"
+    },
+    {
+     "id": 2419343307,
+     "order": 4,
+     "source_title": "اعلموا انما الحياة الدنيا | مميزات رمضان 1445 هجرياً - مسجد الريان | الشيخ محمد خلف حفظه الله",
+     "short_title": "اعلموا انما الحياة الدنيا",
+     "surah_no": null,
+     "scope": "unspecified",
+     "scope_note": null,
+     "duration_ms": 100310,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%86%201445/%D9%85%D9%85%D9%8A%D8%B2%D8%A7%D8%AA/%D8%A7%D8%B9%D9%84%D9%85%D9%88%D8%A7%20%D8%A7%D9%86%D9%85%D8%A7%20%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9%20%D8%A7%D9%84%D8%AF%D9%86%D9%8A%D8%A7.mp3"
     }
    ]
   },
@@ -961,7 +1018,7 @@
      "surah_no": 20,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 1480437,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/020%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%B7%D9%87%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -973,7 +1030,7 @@
      "surah_no": 23,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 1344705,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/023%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%A4%D9%85%D9%86%D9%88%D9%86%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -985,7 +1042,7 @@
      "surah_no": 24,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 1541825,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/024%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D9%88%D8%B1%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -997,7 +1054,7 @@
      "surah_no": 28,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 1748793,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/028%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%82%D8%B5%D8%B5%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -1009,7 +1066,7 @@
      "surah_no": 34,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 1028640,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/034%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%B3%D8%A8%D8%A5%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -1021,7 +1078,7 @@
      "surah_no": 35,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 949600,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/035%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%81%D8%A7%D8%B7%D8%B1%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -1033,7 +1090,7 @@
      "surah_no": 41,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 1090977,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/041%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%81%D8%B5%D9%84%D8%AA%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -1045,7 +1102,7 @@
      "surah_no": 42,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 964414,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/042%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B4%D9%88%D8%B1%D9%89%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -1057,7 +1114,7 @@
      "surah_no": 43,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 944666,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/043%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B2%D8%AE%D8%B1%D9%81%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -1069,7 +1126,7 @@
      "surah_no": 44,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 418612,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/044%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AF%D8%AE%D8%A7%D9%86%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -1081,7 +1138,7 @@
      "surah_no": 45,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 631222,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/045%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D8%A7%D8%AB%D9%8A%D8%A9%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -1093,7 +1150,7 @@
      "surah_no": 33,
      "scope": "partial",
      "scope_note": "ما تيسر",
-     "duration_ms": null,
+     "duration_ms": 1079118,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/033%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D8%AD%D8%B2%D8%A7%D8%A8%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -1105,7 +1162,7 @@
      "surah_no": 13,
      "scope": "partial",
      "scope_note": "ما تيسر",
-     "duration_ms": null,
+     "duration_ms": 470883,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/013%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B1%D8%B9%D8%AF%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -1117,7 +1174,7 @@
      "surah_no": 18,
      "scope": "partial",
      "scope_note": "ما تيسر",
-     "duration_ms": null,
+     "duration_ms": 364415,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/018%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D9%81%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -1129,7 +1186,7 @@
      "surah_no": 36,
      "scope": "partial",
      "scope_note": "ما تيسر",
-     "duration_ms": null,
+     "duration_ms": 343405,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/036%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%8A%D8%B3%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -1140,10 +1197,10 @@
      "short_title": "012 سورة يوسف (ما تيسر) - الجزء 1",
      "surah_no": 12,
      "scope": "partial",
-     "scope_note": "ما تيسر - الجزء 1",
-     "duration_ms": null,
+     "scope_note": "من أول السورة إلى الآية 76 تقريبًا",
+     "duration_ms": 1521684,
      "type": "quran",
-     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/012%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%8A%D9%88%D8%B3%D9%81%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%201%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/012%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%8A%D9%88%D8%B3%D9%81%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%202%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
     {
      "id": 2388482892,
@@ -1153,7 +1210,7 @@
      "surah_no": 7,
      "scope": "partial",
      "scope_note": "ما تيسر",
-     "duration_ms": null,
+     "duration_ms": 1890821,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/007%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B9%D8%B1%D8%A7%D9%81%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -1165,7 +1222,7 @@
      "surah_no": 9,
      "scope": "partial",
      "scope_note": "ما تيسر",
-     "duration_ms": null,
+     "duration_ms": 2227440,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/009%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D9%88%D8%A8%D8%A9%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -1177,7 +1234,7 @@
      "surah_no": 29,
      "scope": "partial",
      "scope_note": "ما تيسر",
-     "duration_ms": null,
+     "duration_ms": 842880,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/029%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B9%D9%86%D9%83%D8%A8%D9%88%D8%AA%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -1189,7 +1246,7 @@
      "surah_no": 16,
      "scope": "partial",
      "scope_note": "ما تيسر",
-     "duration_ms": null,
+     "duration_ms": 685040,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/016%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D8%AD%D9%84%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -1201,7 +1258,7 @@
      "surah_no": 27,
      "scope": "partial",
      "scope_note": "ما تيسر",
-     "duration_ms": null,
+     "duration_ms": 559679,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/027%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D9%85%D9%84%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -1213,7 +1270,7 @@
      "surah_no": 24,
      "scope": "partial",
      "scope_note": "ما تيسر",
-     "duration_ms": null,
+     "duration_ms": 329360,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/024%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D9%88%D8%B1%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -1224,10 +1281,10 @@
      "short_title": "012 سورة يوسف (ما تيسر) - الجزء 2",
      "surah_no": 12,
      "scope": "partial",
-     "scope_note": "ما تيسر - الجزء 2",
-     "duration_ms": null,
+     "scope_note": "من أول السورة إلى الآية 53 تقريبًا",
+     "duration_ms": 1047039,
      "type": "quran",
-     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/012%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%8A%D9%88%D8%B3%D9%81%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%202%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/012%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%8A%D9%88%D8%B3%D9%81%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%201%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
     {
      "id": 2388482841,
@@ -1237,7 +1294,7 @@
      "surah_no": 40,
      "scope": "partial",
      "scope_note": "ما تيسر",
-     "duration_ms": null,
+     "duration_ms": 1010240,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/040%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%BA%D8%A7%D9%81%D8%B1%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     }
@@ -1318,7 +1375,7 @@
      "surah_no": null,
      "scope": "unspecified",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 67996,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/%D9%85%D9%85%D9%8A%D8%B2%D8%A7%D8%AA/%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B1%D8%B9%D8%AF/%D8%A7%D9%81%D9%85%D9%86%20%D9%8A%D8%B9%D9%84%D9%85%20%D8%A7%D9%86%D9%85%D8%A7%20%D8%A7%D9%86%D8%B2%D9%84%20%D8%A7%D9%84%D9%8A%D9%83%20%D9%85%D9%86%20%D8%B1%D8%A8%D9%83.mp3"
     },
@@ -1330,7 +1387,7 @@
      "surah_no": null,
      "scope": "unspecified",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 7471,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/%D9%85%D9%85%D9%8A%D8%B2%D8%A7%D8%AA/%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%20%D9%85%D9%86%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B1%D8%B9%D8%AF/%D9%88%D9%84%D9%82%D8%AF%20%D8%A7%D8%B3%D8%AA%D9%87%D8%B2%D8%A1%20%D8%A8%D8%B1%D8%B3%D9%84.mp3"
     },
@@ -1342,7 +1399,7 @@
      "surah_no": 19,
      "scope": "partial",
      "scope_note": "أواخر السورة",
-     "duration_ms": null,
+     "duration_ms": 93805,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/%D9%85%D9%85%D9%8A%D8%B2%D8%A7%D8%AA/%D9%85%D8%B1%D9%8A%D9%85/%D8%A3%D9%88%D8%A7%D8%AE%D8%B1%20%D9%85%D8%B1%D9%8A%D9%85.mp3"
     },
@@ -1354,7 +1411,7 @@
      "surah_no": null,
      "scope": "unspecified",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 132362,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/%D9%85%D9%85%D9%8A%D8%B2%D8%A7%D8%AA/%D9%85%D8%B1%D9%8A%D9%85/%D9%88%D8%A7%D8%B0%D9%83%D8%B1%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D8%AF%D8%B1%D9%8A%D8%B3.mp3"
     },
@@ -1366,7 +1423,7 @@
      "surah_no": null,
      "scope": "unspecified",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 137247,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/%D9%85%D9%85%D9%8A%D8%B2%D8%A7%D8%AA/%D9%85%D8%B1%D9%8A%D9%85/%D9%88%D8%A7%D9%86%D8%B0%D8%B1%D9%87%D9%85%20%D9%8A%D9%88%D9%85%20%D8%A7%D9%84%D8%AD%D8%B3%D8%B1%D8%A9.mp3"
     },
@@ -1378,7 +1435,7 @@
      "surah_no": null,
      "scope": "unspecified",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 45923,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/%D9%85%D9%85%D9%8A%D8%B2%D8%A7%D8%AA/%D9%8A%D9%88%D8%B3%D9%81/%D9%82%D8%A7%D9%84%20%D8%B1%D8%A8%20%D8%A7%D9%84%D8%B3%D8%AC%D9%86%20%D8%A7%D8%AD%D8%A8%20%D8%A7%D9%84%D9%8A.mp3"
     },
@@ -1390,7 +1447,7 @@
      "surah_no": null,
      "scope": "unspecified",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 49658,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%202026%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1/%D9%85%D9%85%D9%8A%D8%B2%D8%A7%D8%AA/%D9%8A%D9%88%D8%B3%D9%81/%D9%88%D8%B1%D8%A7%D9%88%D8%AF%D8%AA%D9%87%20%D8%A7%D9%84%D8%AA%D9%8A%20%D9%87%D9%88%20%D9%81%D9%8A%20%D8%A8%D9%8A%D8%AA%D9%87%D8%A7.mp3"
     }
@@ -1471,7 +1528,7 @@
      "surah_no": 26,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 1162872,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%AA%D9%87%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1%20-2023/026%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D8%A7%D8%A1%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -1483,7 +1540,7 @@
      "surah_no": 27,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 1047888,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%AA%D9%87%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1%20-2023/027%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D9%85%D9%84%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -1495,7 +1552,7 @@
      "surah_no": 28,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 1275624,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%AA%D9%87%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1%20-2023/028%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%82%D8%B5%D8%B5%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -1507,7 +1564,7 @@
      "surah_no": 29,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 857064,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%AA%D9%87%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1%20-2023/029%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B9%D9%86%D9%83%D8%A8%D9%88%D8%AA%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -1519,7 +1576,7 @@
      "surah_no": 30,
      "scope": "titled_whole",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 767784,
      "type": "quran",
      "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%AA%D9%87%D8%AC%D8%AF%20%D8%A7%D9%84%D9%86%D8%B5%D8%B1%20-2023/030%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B1%D9%88%D9%85%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     },
@@ -1531,7 +1588,7 @@
      "surah_no": null,
      "scope": "unspecified",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 3422806,
      "type": "quran",
      "audio_url": null
     },
@@ -1543,7 +1600,7 @@
      "surah_no": null,
      "scope": "unspecified",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 2333435,
      "type": "quran",
      "audio_url": null
     },
@@ -1555,9 +1612,522 @@
      "surah_no": null,
      "scope": "unspecified",
      "scope_note": null,
-     "duration_ms": null,
+     "duration_ms": 5336757,
      "type": "quran",
      "audio_url": null
+    }
+   ]
+  },
+  {
+   "id": "1445a1",
+   "title": "تهجد رمضان 1444 هـ - مسجد جنة الفردوس",
+   "kind": "تهجد رمضان",
+   "hijri_year": "1444",
+   "mosque": "مسجد جنة الفردوس",
+   "tracks": [
+    {
+     "id": 2388464031,
+     "order": 1,
+     "source_title": "002 سورة البقرة (ما تيسر) | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "002 سورة البقرة (ما تيسر)",
+     "surah_no": 2,
+     "scope": "partial",
+     "scope_note": null,
+     "duration_ms": 1423680,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/002%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A8%D9%82%D8%B1%D8%A9%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464064,
+     "order": 2,
+     "source_title": "003 سورة آل عمران (ما تيسر) | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "003 سورة آل عمران (ما تيسر)",
+     "surah_no": 3,
+     "scope": "partial",
+     "scope_note": null,
+     "duration_ms": 2106840,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/003%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A2%D9%84%20%D8%B9%D9%85%D8%B1%D8%A7%D9%86%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464085,
+     "order": 3,
+     "source_title": "004 سورة النساء (ما تيسر) | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "004 سورة النساء (ما تيسر)",
+     "surah_no": 4,
+     "scope": "partial",
+     "scope_note": null,
+     "duration_ms": 1201680,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/004%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D8%B3%D8%A7%D8%A1%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464040,
+     "order": 4,
+     "source_title": "005 سورة المائدة (ما تيسر) | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "005 سورة المائدة (ما تيسر)",
+     "surah_no": 5,
+     "scope": "partial",
+     "scope_note": null,
+     "duration_ms": 2097744,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/005%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D8%AF%D8%A9%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464043,
+     "order": 5,
+     "source_title": "006 سورة الأنعام (ما تيسر) | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "006 سورة الأنعام (ما تيسر)",
+     "surah_no": 6,
+     "scope": "partial",
+     "scope_note": null,
+     "duration_ms": 1448832,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/006%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D8%B9%D8%A7%D9%85%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464016,
+     "order": 6,
+     "source_title": "007 سورة الأعراف (ما تيسر) | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "007 سورة الأعراف (ما تيسر)",
+     "surah_no": 7,
+     "scope": "partial",
+     "scope_note": null,
+     "duration_ms": 1874184,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/007%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B9%D8%B1%D8%A7%D9%81%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388463995,
+     "order": 7,
+     "source_title": "008 سورة الأنفال (ما تيسر) | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "008 سورة الأنفال (ما تيسر)",
+     "surah_no": 8,
+     "scope": "partial",
+     "scope_note": null,
+     "duration_ms": 635064,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/008%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D9%86%D9%81%D8%A7%D9%84%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464052,
+     "order": 8,
+     "source_title": "009 سورة التوبة (ما تيسر) | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "009 سورة التوبة (ما تيسر)",
+     "surah_no": 9,
+     "scope": "partial",
+     "scope_note": null,
+     "duration_ms": 1778208,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/009%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D9%88%D8%A8%D8%A9%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388463992,
+     "order": 9,
+     "source_title": "011 سورة هود | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "011 سورة هود",
+     "surah_no": 11,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 2096064,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/011%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%87%D9%88%D8%AF%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464010,
+     "order": 10,
+     "source_title": "012 سورة يوسف (ما تيسر) | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "012 سورة يوسف (ما تيسر)",
+     "surah_no": 12,
+     "scope": "partial",
+     "scope_note": null,
+     "duration_ms": 857135,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/012%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%8A%D9%88%D8%B3%D9%81%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464112,
+     "order": 11,
+     "source_title": "015 سورة الحجر | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "015 سورة الحجر",
+     "surah_no": 15,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 860208,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/015%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AC%D8%B1%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464007,
+     "order": 12,
+     "source_title": "016 سورة النحل | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "016 سورة النحل",
+     "surah_no": 16,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 2262144,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/016%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D8%AD%D9%84%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464076,
+     "order": 13,
+     "source_title": "018 سورة الكهف (ما تيسر) | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "018 سورة الكهف (ما تيسر)",
+     "surah_no": 18,
+     "scope": "partial",
+     "scope_note": null,
+     "duration_ms": 381240,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/018%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D9%81%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388463998,
+     "order": 14,
+     "source_title": "019 سورة مريم | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "019 سورة مريم",
+     "surah_no": 19,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 1086480,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/019%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%85%D8%B1%D9%8A%D9%85%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388463989,
+     "order": 15,
+     "source_title": "020 سورة طه | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "020 سورة طه",
+     "surah_no": 20,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 1489728,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/020%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%B7%D9%87%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464079,
+     "order": 16,
+     "source_title": "023 سورة المؤمنون | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "023 سورة المؤمنون",
+     "surah_no": 23,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 1281600,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/023%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%A4%D9%85%D9%86%D9%88%D9%86%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464073,
+     "order": 17,
+     "source_title": "024 سورة النور | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "024 سورة النور",
+     "surah_no": 24,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 1642608,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/024%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D9%88%D8%B1%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464022,
+     "order": 18,
+     "source_title": "025 سورة الفرقان (ما تيسر) | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "025 سورة الفرقان (ما تيسر)",
+     "surah_no": 25,
+     "scope": "partial",
+     "scope_note": null,
+     "duration_ms": 312552,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/025%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D9%82%D8%A7%D9%86%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464094,
+     "order": 19,
+     "source_title": "027 سورة النمل (ما تيسر) | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "027 سورة النمل (ما تيسر)",
+     "surah_no": 27,
+     "scope": "partial",
+     "scope_note": null,
+     "duration_ms": 485592,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/027%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%86%D9%85%D9%84%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464001,
+     "order": 20,
+     "source_title": "028 سورة القصص | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "028 سورة القصص",
+     "surah_no": 28,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 1478688,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/028%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%82%D8%B5%D8%B5%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464082,
+     "order": 21,
+     "source_title": "029 سورة العنكبوت (ما تيسر) | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "029 سورة العنكبوت (ما تيسر)",
+     "surah_no": 29,
+     "scope": "partial",
+     "scope_note": null,
+     "duration_ms": 684815,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/029%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B9%D9%86%D9%83%D8%A8%D9%88%D8%AA%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464037,
+     "order": 22,
+     "source_title": "033 سورة الأحزاب (ما تيسر) | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "033 سورة الأحزاب (ما تيسر)",
+     "surah_no": 33,
+     "scope": "partial",
+     "scope_note": null,
+     "duration_ms": 941352,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/033%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D8%AD%D8%B2%D8%A7%D8%A8%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464028,
+     "order": 23,
+     "source_title": "034 سورة سبإ | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "034 سورة سبإ",
+     "surah_no": 34,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 934224,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/034%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%B3%D8%A8%D8%A5%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464088,
+     "order": 24,
+     "source_title": "035 سورة فاطر | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "035 سورة فاطر",
+     "surah_no": 35,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 942432,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/035%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%81%D8%A7%D8%B7%D8%B1%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464004,
+     "order": 25,
+     "source_title": "036 سورة يس (ما تيسر) | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "036 سورة يس (ما تيسر)",
+     "surah_no": 36,
+     "scope": "partial",
+     "scope_note": null,
+     "duration_ms": 319824,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/036%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%8A%D8%B3%20%28%D9%85%D8%A7%20%D8%AA%D9%8A%D8%B3%D8%B1%29%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464103,
+     "order": 26,
+     "source_title": "046 سورة الأحقاف | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "046 سورة الأحقاف",
+     "surah_no": 46,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 685248,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/046%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A3%D8%AD%D9%82%D8%A7%D9%81%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464019,
+     "order": 27,
+     "source_title": "047 سورة محمد | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "047 سورة محمد",
+     "surah_no": 47,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 630335,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/047%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%85%D8%AD%D9%85%D8%AF%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464061,
+     "order": 28,
+     "source_title": "048 سورة الفتح | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "048 سورة الفتح",
+     "surah_no": 48,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 593088,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/048%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%81%D8%AA%D8%AD%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464070,
+     "order": 29,
+     "source_title": "049 سورة الحجرات | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "049 سورة الحجرات",
+     "surah_no": 49,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 399552,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/049%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AC%D8%B1%D8%A7%D8%AA%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464055,
+     "order": 30,
+     "source_title": "050 سورة ق | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "050 سورة ق",
+     "surah_no": 50,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 465504,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/050%20%D8%B3%D9%88%D8%B1%D8%A9%20%D9%82%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464106,
+     "order": 31,
+     "source_title": "051 سورة الذاريات | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "051 سورة الذاريات",
+     "surah_no": 51,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 414000,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/051%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B0%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464049,
+     "order": 32,
+     "source_title": "058 سورة المجادلة | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "058 سورة المجادلة",
+     "surah_no": 58,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 539592,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/058%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D8%AF%D9%84%D8%A9%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464109,
+     "order": 33,
+     "source_title": "059 سورة الحشر | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "059 سورة الحشر",
+     "surah_no": 59,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 548495,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/059%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AD%D8%B4%D8%B1%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464013,
+     "order": 34,
+     "source_title": "060 سورة الممتحنة | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "060 سورة الممتحنة",
+     "surah_no": 60,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 377255,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/060%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D9%85%D8%AA%D8%AD%D9%86%D8%A9%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464097,
+     "order": 35,
+     "source_title": "061 سورة الصف | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "061 سورة الصف",
+     "surah_no": 61,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 228432,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/061%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B5%D9%81%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464091,
+     "order": 36,
+     "source_title": "062 سورة الجمعة | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "062 سورة الجمعة",
+     "surah_no": 62,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 165168,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/062%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464058,
+     "order": 37,
+     "source_title": "063 سورة المنافقون | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "063 سورة المنافقون",
+     "surah_no": 63,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 206352,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/063%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%81%D9%82%D9%88%D9%86%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464025,
+     "order": 38,
+     "source_title": "064 سورة التغابن | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "064 سورة التغابن",
+     "surah_no": 64,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 273864,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/064%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D8%BA%D8%A7%D8%A8%D9%86%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464067,
+     "order": 39,
+     "source_title": "065 سورة الطلاق | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "065 سورة الطلاق",
+     "surah_no": 65,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 348095,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/065%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D9%82%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464034,
+     "order": 40,
+     "source_title": "066 سورة التحريم | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "066 سورة التحريم",
+     "surah_no": 66,
+     "scope": "titled_whole",
+     "scope_note": null,
+     "duration_ms": 264335,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/066%20%D8%B3%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D9%85%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464046,
+     "order": 41,
+     "source_title": "جزء عم | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "جزء عم",
+     "surah_no": null,
+     "scope": "unspecified",
+     "scope_note": null,
+     "duration_ms": 2827848,
+     "type": "quran",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/%D8%AC%D8%B2%D8%A1%20%D8%B9%D9%85%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
+    },
+    {
+     "id": 2388464100,
+     "order": 42,
+     "source_title": "دعاء ختم القرآن | تهجد رمضان 1444 هجرياً - مسجد جنة الفردوس | الشيخ محمد خلف حفظه الله",
+     "short_title": "دعاء ختم القرآن",
+     "surah_no": null,
+     "scope": "unspecified",
+     "scope_note": null,
+     "duration_ms": 933672,
+     "type": "dua",
+     "audio_url": "https://archive.org/download/mohamed-khalaf-ramadan-recitations/%D8%B1%D9%85%D8%B6%D8%A7%D9%86%201444%20%D8%AC%D9%86%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%AF%D9%88%D8%B3/%D8%AF%D8%B9%D8%A7%D8%A1%20%D8%AE%D8%AA%D9%85%20%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%20-%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%AE%D9%84%D9%81.mp3"
     }
    ]
   }
