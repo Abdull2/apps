@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="ar">
 <head>
-  <meta name="robots" content="noindex">
   <!--
     If you are serving your web app in a path other than the root, change the
     href value below to reflect the base path you are serving from.
@@ -20,6 +19,7 @@
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <meta name="description" content="تلاوات الشيخ محمد خلف - تطبيق غير رسمي">
+  <meta name="robots" content="noindex">
 
   <!--
     Uncomment the tag below to lay the app out underneath the parts of the
@@ -44,10 +44,44 @@
 
   <title>تلاوات الشيخ محمد خلف</title>
   <link rel="manifest" href="manifest.json">
+
+  <style>
+    /* شاشة تحميل تظهر حتى أول إطار من فلاتر */
+    #splash {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      background: #1B2A41;
+      color: #EDF0F4;
+      font-family: "Almarai", "Segoe UI", Tahoma, sans-serif;
+      font-size: 15px;
+      direction: rtl;
+      transition: opacity 0.25s ease-out;
+    }
+    #splash .ring {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 3px solid rgba(200, 161, 101, 0.25);
+      border-top-color: #C8A165;
+      animation: splash-spin 0.9s linear infinite;
+    }
+    @keyframes splash-spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) {
+      #splash .ring { animation: none; }
+    }
+  </style>
 </head>
 <body>
-<style>#splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#111;color:#eee;font-family:system-ui,sans-serif;z-index:9;transition:opacity .4s}#splash img{width:112px;height:112px;border-radius:24px;object-fit:cover}#splash b{font-size:19px}#splash span{font-size:14px;opacity:.7}</style>
-<div id="splash" dir="rtl"><img src="icons/Icon-192.png" alt=""><b>تلاوات الشيخ محمد خلف</b><span>جاري التحميل…</span></div><script>window.addEventListener('flutter-first-frame',function(){var s=document.getElementById('splash');if(s){s.style.opacity=0;setTimeout(function(){s.remove()},450)}});</script>
+  <div id="splash" role="status" aria-live="polite">
+    <div class="ring"></div>
+    <div>جاري التحميل…</div>
+  </div>
 
   <!--
     You can customize the "flutter_bootstrap.js" script.
@@ -58,5 +92,14 @@
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
   <script src="flutter_bootstrap.js" async></script>
+  <script>
+    // تخفي شاشة التحميل عند أول إطار ترسمه فلاتر.
+    window.addEventListener('flutter-first-frame', function () {
+      var s = document.getElementById('splash');
+      if (!s) return;
+      s.style.opacity = '0';
+      setTimeout(function () { s.remove(); }, 260);
+    });
+  </script>
 </body>
 </html>
