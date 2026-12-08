@@ -40,7 +40,11 @@
   <meta name="apple-mobile-web-app-title" content="تلاوات القارئ عبد الرحمن المنسي">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
 
-  <!-- Favicon -->
+  <!-- Favicon: a tight crop on the green dome, because the full frame is a blur at 16px -->
+  <link rel="icon" href="favicon.ico" sizes="any"/>
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png"/>
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"/>
+  <link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png"/>
   <link rel="icon" type="image/png" href="favicon.png"/>
 
   <title>تلاوات القارئ عبد الرحمن المنسي</title>
@@ -52,6 +56,7 @@
       gap: 20px; background: #252C48; color: #EFEADF;
       font-family: 'Segoe UI', Tahoma, system-ui, sans-serif; direction: rtl;
     }
+    #boot .ic { width: 104px; height: 104px; border-radius: 23%; box-shadow: 0 8px 26px rgba(0,0,0,0.38); }
     #boot .nm { font-size: 21px; font-weight: 700; text-align: center; padding: 0 26px; line-height: 1.5; }
     #boot .sp {
       width: 34px; height: 34px; border-radius: 50%;
@@ -75,6 +80,7 @@
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
   <div id="boot">
+    <img class="ic" src="images/loading-192.png" alt="">
     <div class="nm">تلاوات القارئ عبد الرحمن المنسي</div>
     <div class="sp"></div>
   </div>
