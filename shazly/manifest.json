@@ -1,5 +1,6 @@
 {
   "name": "تلاوات الشيخ إبراهيم الشاذلي",
+  "id": "/apps/shazly/",
   "short_name": "الشاذلي",
   "start_url": ".",
   "display": "standalone",
@@ -31,5 +32,6 @@
       "type": "image/png",
       "purpose": "maskable"
     }
-  ]
+  ],
+  "scope": "./"
 }

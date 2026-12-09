@@ -1,5 +1,6 @@
 {
   "name": "دروس الشيخ محمد الحسن الددو",
+  "id": "/apps/dedew/",
   "short_name": "دروس الددو",
   "start_url": ".",
   "display": "standalone",
@@ -33,5 +34,6 @@
     }
   ],
   "lang": "ar",
-  "dir": "rtl"
+  "dir": "rtl",
+  "scope": "./"
 }

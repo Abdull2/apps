@@ -1,5 +1,6 @@
 {
   "name": "دروس د. أحمد عبد المنعم (غير رسمي)",
+  "id": "/apps/amn/",
   "short_name": "دروس أحمد عبد المنعم",
   "start_url": ".",
   "display": "standalone",
@@ -33,5 +34,6 @@
     }
   ],
   "lang": "ar",
-  "dir": "rtl"
+  "dir": "rtl",
+  "scope": "./"
 }

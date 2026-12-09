@@ -1,5 +1,6 @@
 {
   "name": "دروس الشيخ سمير مصطفى",
+  "id": "/apps/samir/",
   "short_name": "دروس الشيخ سمير",
   "start_url": ".",
   "display": "standalone",
@@ -33,5 +34,6 @@
     }
   ],
   "lang": "ar",
-  "dir": "rtl"
+  "dir": "rtl",
+  "scope": "./"
 }
