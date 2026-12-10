@@ -61,21 +61,61 @@
 <style>#splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#111;color:#eee;font-family:system-ui,sans-serif;z-index:9;transition:opacity .4s}#splash img{width:112px;height:112px;border-radius:24px;object-fit:cover}#splash b{font-size:19px}#splash span{font-size:14px;opacity:.7}</style>
 <div id="splash" dir="rtl"><img src="icons/Icon-192.png" alt=""><b>تلاوات الشيخ محمد عبد العزيز</b><span>جاري التحميل…</span></div><script>window.addEventListener('flutter-first-frame',function(){var s=document.getElementById('splash');if(s){s.style.opacity=0;setTimeout(function(){s.remove()},450)}});</script>
 <script>
-  // Saving a recitation on the web build: fetch the file and hand it to the
-  // browser as a download. Falls back to opening it if the fetch is refused.
-  window.abdelazizSave = async function (url, name) {
+  // Saving a recitation on the web build.
+  //
+  // The library has single files up to ~84,000 seconds, which is several
+  // hundred megabytes. Buffering one of those into a Blob kills an iOS tab,
+  // so nothing is ever buffered on iOS, and nothing above MAX_BUFFER is
+  // buffered anywhere. When we do not buffer we hand the URL straight to the
+  // browser with a download anchor: no fetch, no object URL, no memory spike.
+  //
+  // Returns one of 'saved' (the file is downloading), 'direct' (the browser
+  // took the URL itself) or 'failed' (nothing happened). The app shows the
+  // user a line for anything other than 'saved', so a save never silently
+  // turns into playback.
+  var ABDELAZIZ_MAX_BUFFER = 64 * 1024 * 1024;
+
+  window.abdelazizSave = async function (url, name, bytes) {
+    var ua = navigator.userAgent || '';
+    var isIOS = /iPad|iPhone|iPod/.test(ua) ||
+        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    var known = typeof bytes === 'number' && isFinite(bytes) && bytes > 0;
+    var tooBig = !known || bytes > ABDELAZIZ_MAX_BUFFER;
+
+    function handOff() {
+      try {
+        var a = document.createElement('a');
+        a.href = url;
+        a.download = name;
+        a.rel = 'noopener';
+        document.body.appendChild(a);
+        a.click();
+        setTimeout(function () { a.remove(); }, 4000);
+        return 'direct';
+      } catch (e) {
+        return 'failed';
+      }
+    }
+
+    // iOS: never fetch a recitation, however small the file claims to be.
+    if (isIOS) return handOff() === 'failed' ? 'failed' : 'ios';
+    if (tooBig) return handOff();
+
     try {
-      const r = await fetch(url, { mode: 'cors' });
+      var r = await fetch(url, { mode: 'cors' });
       if (!r.ok) throw new Error('http ' + r.status);
-      const b = await r.blob();
-      const a = document.createElement('a');
-      a.href = URL.createObjectURL(b);
-      a.download = name;
-      document.body.appendChild(a);
-      a.click();
-      setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 4000);
+      var b = await r.blob();
+      var o = document.createElement('a');
+      o.href = URL.createObjectURL(b);
+      o.download = name;
+      document.body.appendChild(o);
+      o.click();
+      setTimeout(function () { URL.revokeObjectURL(o.href); o.remove(); }, 4000);
+      return 'saved';
     } catch (e) {
-      window.open(url, '_blank');
+      // The fetch path is refused or fails: hand the URL over rather than
+      // opening the media file in a tab, and report it so the app can say so.
+      return handOff();
     }
   };
 </script>
