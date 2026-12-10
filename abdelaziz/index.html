@@ -60,5 +60,24 @@
   <script src="flutter_bootstrap.js" async></script>
 <style>#splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#111;color:#eee;font-family:system-ui,sans-serif;z-index:9;transition:opacity .4s}#splash img{width:112px;height:112px;border-radius:24px;object-fit:cover}#splash b{font-size:19px}#splash span{font-size:14px;opacity:.7}</style>
 <div id="splash" dir="rtl"><img src="icons/Icon-192.png" alt=""><b>تلاوات الشيخ محمد عبد العزيز</b><span>جاري التحميل…</span></div><script>window.addEventListener('flutter-first-frame',function(){var s=document.getElementById('splash');if(s){s.style.opacity=0;setTimeout(function(){s.remove()},450)}});</script>
+<script>
+  // Saving a recitation on the web build: fetch the file and hand it to the
+  // browser as a download. Falls back to opening it if the fetch is refused.
+  window.abdelazizSave = async function (url, name) {
+    try {
+      const r = await fetch(url, { mode: 'cors' });
+      if (!r.ok) throw new Error('http ' + r.status);
+      const b = await r.blob();
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(b);
+      a.download = name;
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 4000);
+    } catch (e) {
+      window.open(url, '_blank');
+    }
+  };
+</script>
 </body>
 </html>
