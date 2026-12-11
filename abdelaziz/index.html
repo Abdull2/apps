@@ -1,123 +1,62 @@
-<!DOCTYPE html>
-<html lang="ar">
-<head>
-  <meta name="robots" content="noindex">
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
-  <base href="/apps/abdelaziz/">
-
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
   <meta charset="UTF-8">
-  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="أرشيف تلاوات الشيخ محمد عبد العزيز">
-  <meta name="theme-color" content="#E8DEC6" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#14110E" media="(prefers-color-scheme: dark)">
-  <style>body{background:#F5F1E8}@media(prefers-color-scheme:dark){body{background:#0F1514}}</style>
-
-  <!--
-    Uncomment the tag below to lay the app out underneath the parts of the
-    screen that the device obstructs, such as a display cutout, the rounded
-    corners of the screen, or a home indicator.
-
-    Without it, the browser keeps the app clear of them, and `SafeArea` and
-    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
-    screen, and it is up to the app to keep its own content out of the way,
-    which is what `SafeArea` is for.
-  -->
-  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
-
-  <!-- iOS meta tags & icons -->
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="تلاوات الشيخ محمد عبد العزيز">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#ECECE9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0E0D12" media="(prefers-color-scheme: dark)">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
-
-  <title>تلاوات الشيخ محمد عبد العزيز</title>
+  <link rel="icon" type="image/png" href="favicon.png">
   <link rel="manifest" href="manifest.json">
-</head>
-<body>
-  <!--
-    You can customize the "flutter_bootstrap.js" script.
-    This is useful to provide a custom configuration to the Flutter loader
-    or to give the user feedback during the initialization process.
-
-    For more details:
-    * https://docs.flutter.dev/platform-integration/web/initialization
-  -->
-  <script src="flutter_bootstrap.js" async></script>
-<style>#splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#111;color:#eee;font-family:system-ui,sans-serif;z-index:9;transition:opacity .4s}#splash img{width:112px;height:112px;border-radius:24px;object-fit:cover}#splash b{font-size:19px}#splash span{font-size:14px;opacity:.7}</style>
-<div id="splash" dir="rtl"><img src="icons/Icon-192.png" alt=""><b>تلاوات الشيخ محمد عبد العزيز</b><span>جاري التحميل…</span></div><script>window.addEventListener('flutter-first-frame',function(){var s=document.getElementById('splash');if(s){s.style.opacity=0;setTimeout(function(){s.remove()},450)}});</script>
-<script>
-  // Saving a recitation on the web build.
-  //
-  // The library has single files up to ~84,000 seconds, which is several
-  // hundred megabytes. Buffering one of those into a Blob kills an iOS tab,
-  // so nothing is ever buffered on iOS, and nothing above MAX_BUFFER is
-  // buffered anywhere. When we do not buffer we hand the URL straight to the
-  // browser with a download anchor: no fetch, no object URL, no memory spike.
-  //
-  // Returns one of 'saved' (the file is downloading), 'direct' (the browser
-  // took the URL itself) or 'failed' (nothing happened). The app shows the
-  // user a line for anything other than 'saved', so a save never silently
-  // turns into playback.
-  var ABDELAZIZ_MAX_BUFFER = 64 * 1024 * 1024;
-
-  window.abdelazizSave = async function (url, name, bytes) {
-    var ua = navigator.userAgent || '';
-    var isIOS = /iPad|iPhone|iPod/.test(ua) ||
-        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-    var known = typeof bytes === 'number' && isFinite(bytes) && bytes > 0;
-    var tooBig = !known || bytes > ABDELAZIZ_MAX_BUFFER;
-
-    function handOff() {
-      try {
-        var a = document.createElement('a');
-        a.href = url;
-        a.download = name;
-        a.rel = 'noopener';
-        document.body.appendChild(a);
-        a.click();
-        setTimeout(function () { a.remove(); }, 4000);
-        return 'direct';
-      } catch (e) {
-        return 'failed';
-      }
+  <title>الرئيسية — تلاوات الشيخ محمد عبد العزيز</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="app.css">
+  <link rel="stylesheet" href="dark.css">
+  <style>
+    @font-face {
+      font-family: 'Material Symbols Outlined';
+      font-style: normal;
+      font-weight: 100 700;
+      font-display: block;
+      src: url(assets/ms.woff2) format('woff2');
     }
-
-    // iOS: never fetch a recitation, however small the file claims to be.
-    if (isIOS) return handOff() === 'failed' ? 'failed' : 'ios';
-    if (tooBig) return handOff();
-
-    try {
-      var r = await fetch(url, { mode: 'cors' });
-      if (!r.ok) throw new Error('http ' + r.status);
-      var b = await r.blob();
-      var o = document.createElement('a');
-      o.href = URL.createObjectURL(b);
-      o.download = name;
-      document.body.appendChild(o);
-      o.click();
-      setTimeout(function () { URL.revokeObjectURL(o.href); o.remove(); }, 4000);
-      return 'saved';
-    } catch (e) {
-      // The fetch path is refused or fails: hand the URL over rather than
-      // opening the media file in a tab, and report it so the app can say so.
-      return handOff();
+    .material-symbols-outlined {
+      font-family: 'Material Symbols Outlined';
+      font-weight: normal;
+      font-style: normal;
+      font-size: 24px;
+      line-height: 1;
+      letter-spacing: normal;
+      text-transform: none;
+      display: inline-block;
+      white-space: nowrap;
+      word-wrap: normal;
+      direction: ltr;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
     }
-  };
-</script>
-</body>
-</html>
+  </style>
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+  <style>
+    :root { color-scheme: light; }
+    body.mini-on [data-stitch-vh] { padding-bottom: 12rem; }
+    .az-seek { -webkit-appearance: none; appearance: none; width: 100%; height: 3px; border-radius: 999px; background: #D2D2CD; outline: none; cursor: pointer; }
+    .az-seek::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 13px; height: 13px; border-radius: 50%; background: #111111; border: 0; box-shadow: 0 1px 4px rgba(20,20,19,0.35); }
+    .az-seek::-moz-range-thumb { width: 13px; height: 13px; border-radius: 50%; background: #111111; border: 0; }
+    .az-seek::-moz-range-track { height: 3px; border-radius: 999px; background: #D2D2CD; }
+  </style>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div id="app"></div>
+  <div id="mini-root"></div>
+  <div id="sheet-root"></div>
+  <div id="toast-root" class="fixed inset-x-0 bottom-24 z-50 flex justify-center px-page-margin pointer-events-none"></div>
+  <script>
+    if ('serviceWorker' in navigator && location.protocol === 'https:') {
+      window.addEventListener('load', function(){
+        navigator.serviceWorker.register('sw.js').catch(function(){});
+      });
+    }
+  </script>
+  <script src="app.js"></script>
+</body></html>
