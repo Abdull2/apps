@@ -1,61 +1,26 @@
 <!DOCTYPE html>
-<html lang="ar">
+<html lang="ar" dir="rtl">
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
-  <base href="/apps/shazly/">
-
-  <meta charset="UTF-8">
-  <meta name="robots" content="noindex">
-  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="تلاوات الشيخ إبراهيم الشاذلي - تطبيق غير رسمي">
-
-  <!--
-    Uncomment the tag below to lay the app out underneath the parts of the
-    screen that the device obstructs, such as a display cutout, the rounded
-    corners of the screen, or a home indicator.
-
-    Without it, the browser keeps the app clear of them, and `SafeArea` and
-    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
-    screen, and it is up to the app to keep its own content out of the way,
-    which is what `SafeArea` is for.
-  -->
-  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
-
-  <!-- iOS meta tags & icons -->
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="الشاذلي">
-  <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
-
-  <title>تلاوات الشيخ إبراهيم الشاذلي</title>
-  <link rel="manifest" href="manifest.json">
-<style>#splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#111;color:#eee;font-family:system-ui,sans-serif;z-index:9;transition:opacity .4s}#splash img{width:112px;height:112px;border-radius:24px;object-fit:cover}#splash b{font-size:19px}#splash span{font-size:14px;opacity:.7}</style>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تلاوات الشيخ إبراهيم الشاذلي</title>
+<script>
+(function(){
+    var to="https://tadaruq.github.io/apps/shazly/"+location.search;
+    var K={"flutter.theme_mode":"S","flutter.speed":"N","flutter.favorites":"S","flutter.history":"S","flutter.progress":"S","flutter.completed":"S","flutter.last_played":"N"};
+    function ok(t,r){if(typeof r!=='string'||r.length>300000)return false;var v=JSON.parse(r);
+      return t==='J'||(t==='L'?Array.isArray(v)&&v.every(function(x){return typeof x==='string'}):t==='N'?typeof v==='number':t==='B'?typeof v==='boolean':typeof v==='string')}
+    try{
+      var d={};
+      Object.keys(K).forEach(function(k){try{var r=localStorage.getItem(k);if(r!==null&&ok(K[k],r))d[k]=r}catch(e){}});
+      if(Object.keys(d).length)to+='#m='+encodeURIComponent(JSON.stringify(d));
+    }catch(e){}
+    location.replace(to);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://tadaruq.github.io/apps/shazly/"></noscript>
+<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#f6f4ee;color:#1d2a26;font-family:system-ui,"Segoe UI",Tahoma,sans-serif;text-align:center}a{color:#1d4d40;font-size:1.1rem}</style>
 </head>
-<body>
-  <div id="splash" dir="rtl"><img src="icons/Icon-192.png" alt=""><b>الشيخ إبراهيم الشاذلي</b><span>جاري التحميل…</span></div><script>window.addEventListener('flutter-first-frame',function(){var s=document.getElementById('splash');if(s){s.style.opacity=0;setTimeout(function(){s.remove()},450)}});</script>
-  <!--
-    You can customize the "flutter_bootstrap.js" script.
-    This is useful to provide a custom configuration to the Flutter loader
-    or to give the user feedback during the initialization process.
-
-    For more details:
-    * https://docs.flutter.dev/platform-integration/web/initialization
-  -->
-  <script src="flutter_bootstrap.js" async></script>
-</body>
+<body><p>التطبيق انتقل إلى مكان جديد.<br><br><a href="https://tadaruq.github.io/apps/shazly/">افتح التطبيق</a></p></body>
 </html>
